@@ -1,319 +1,319 @@
 id,name,status,trust_level,trust_score,uptime_30d_percent,checks_30d,directions_avg_30d,last_successful_check,url
-2343,100 Dollars,active,unknown,38,100,721,12146,2026-12-27T10:02:00.012Z,https://p2pie.com/exchangers/100dollars
-2397,13 EXCHANGER,active,verified,50,100,616,1840,2026-12-27T10:02:00.012Z,https://p2pie.com/exchangers/13xchanger
-1355,24-WM,active,unknown,20,100,424,26,2026-12-27T10:02:00.012Z,https://p2pie.com/exchangers/24-wm
-1637,7Pay,active,reliable,90,100,384,314,2026-12-27T10:02:00.012Z,https://p2pie.com/exchangers/7pay
-1474,818,active,unknown,10,100,721,2673,2026-12-27T10:02:00.012Z,https://p2pie.com/exchangers/818
-2286,Axo-Cash,active,verified,69,100,721,2062,2026-12-27T10:02:00.012Z,https://p2pie.com/exchangers/axo-cash
-2083,Bitbox-PW,active,unknown,34,100,721,652,2026-12-27T10:02:00.012Z,https://p2pie.com/exchangers/bitbox-pw
-1100,BitExchanger,active,verified,59,100,721,365,2026-12-27T10:02:00.012Z,https://p2pie.com/exchangers/bit-exchanger
-1080,Coindrop,active,reliable,85,100,721,3031,2026-12-27T10:02:00.012Z,https://p2pie.com/exchangers/coindrop
-859,CryptoBox,active,verified,60,100,721,25,2026-12-27T10:02:00.012Z,https://p2pie.com/exchangers/crypto-box
-1444,Cryptofiat.Finance,active,unknown,44,100,721,6,2026-12-27T10:02:00.012Z,https://p2pie.com/exchangers/cryptofiat
-2119,Darken-Vip,active,verified,62,100,384,2658,2026-12-27T10:02:00.012Z,https://p2pie.com/exchangers/darken-vip
-974,Delets,active,reliable,75,100,721,2437,2026-12-27T10:02:00.012Z,https://p2pie.com/exchangers/delets
-1373,E-Change,active,reliable,75,100,721,5205,2026-12-27T10:02:00.012Z,https://p2pie.com/exchangers/e-change
-994,Elite Obmen,active,reliable,78,100,721,5674,2026-12-27T10:02:00.012Z,https://p2pie.com/exchangers/elite-obmen
-1378,ExWm,active,reliable,85,100,721,16581,2026-12-27T10:02:00.012Z,https://p2pie.com/exchangers/exwm
-1385,Instabit,active,verified,69,100,721,54,2026-12-27T10:02:00.012Z,https://p2pie.com/exchangers/instabit
-1572,Mason-EX,active,verified,65,100,721,1166,2026-12-27T10:02:00.012Z,https://p2pie.com/exchangers/mason-ex
-1207,MasterChange,active,reliable,85,100,721,187,2026-12-27T10:02:00.012Z,https://p2pie.com/exchangers/master-change
-2181,Omegacrypto,active,verified,45,100,721,307,2026-12-27T10:02:00.012Z,https://p2pie.com/exchangers/omegacrypto-exchange
-1261,Paspar,active,reliable,83,100,721,159,2026-12-27T10:02:00.012Z,https://p2pie.com/exchangers/paspar
-2192,RamonCash,active,reliable,75,100,721,2388,2026-12-27T10:02:00.012Z,https://p2pie.com/exchangers/ramon-money
-1354,SuperChange,active,reliable,77,100,721,442,2026-12-27T10:02:00.012Z,https://p2pie.com/exchangers/superchange
-2350,Teddy Exchange,active,unknown,36,100,721,12260,2026-12-27T10:02:00.012Z,https://p2pie.com/exchangers/teddy-exchange
-883,Vobmenka,active,reliable,80,100,721,13826,2026-12-27T10:02:00.012Z,https://p2pie.com/exchangers/vobmenka
-882,WM-Sha,active,reliable,94,100,360,13,2026-12-27T10:02:00.012Z,https://p2pie.com/exchangers/wm-sha
-1075,Xchange-24,active,verified,67,100,429,61,2026-12-27T10:02:00.012Z,https://p2pie.com/exchangers/xchange-24
-2347,Bitrion,active,verified,46,99.9,721,1048,2026-12-27T10:02:00.012Z,https://p2pie.com/exchangers/bitrion
-1460,Bro,active,verified,50,99.9,721,1341,2026-12-27T10:02:00.012Z,https://p2pie.com/exchangers/bro
-2044,CashRocket,active,verified,63,99.9,721,9470,2026-12-27T10:02:00.012Z,https://p2pie.com/exchangers/cashrocket
-1276,Coin-Cat,active,reliable,85,99.9,721,2339,2026-12-27T10:02:00.012Z,https://p2pie.com/exchangers/coin-cat
-2333,Exchange Bizon,active,verified,55,99.9,721,237,2026-12-27T10:02:00.012Z,https://p2pie.com/exchangers/exchange-bizon-com
-1165,Fast-WM,active,reliable,80,99.9,721,4477,2026-12-27T10:02:00.012Z,https://p2pie.com/exchangers/fast-wm
-2150,Hinadex,active,verified,50,99.9,721,3550,2026-12-27T10:02:00.012Z,https://p2pie.com/exchangers/hinadex-com
-2160,Lampabit,active,verified,55,99.9,721,639,2026-12-27T10:02:00.012Z,https://p2pie.com/exchangers/lampabit-com
-1569,Lets-Pay,active,reliable,78,99.9,721,366,2026-12-27T10:02:00.012Z,https://p2pie.com/exchangers/lets-pay
-2316,Local-Pay,active,reliable,85,99.9,721,244,2026-12-27T10:02:00.012Z,https://p2pie.com/exchangers/local-pay-com
-2346,moneto4ka,active,verified,52,99.9,721,12246,2026-12-27T10:02:00.012Z,https://p2pie.com/exchangers/moneto4ka
-1688,MultiKassa,active,reliable,76,99.9,721,1204,2026-12-27T10:02:00.012Z,https://p2pie.com/exchangers/multi-kassa
-1215,ObmenMoney,active,reliable,85,99.9,721,10723,2026-12-27T10:02:00.012Z,https://p2pie.com/exchangers/obmen-money
-2294,Pangeya Exchange,active,verified,45,99.9,721,211,2026-12-27T10:02:00.012Z,https://p2pie.com/exchangers/pangeya-exchange
-1534,W-Box,active,reliable,75,99.9,721,20177,2026-12-27T10:02:00.012Z,https://p2pie.com/exchangers/w-box
-2237,Xpoint,active,reliable,70,99.9,721,16,2026-12-27T10:02:00.012Z,https://p2pie.com/exchangers/xpoint-pro
-1170,Mega Change,active,reliable,88,99.8,429,118,2026-12-27T10:02:00.012Z,https://p2pie.com/exchangers/mega-change
-887,Vmex,active,reliable,98,99.8,429,10,2026-12-27T10:02:00.012Z,https://p2pie.com/exchangers/vmex
-1204,1Wm,active,reliable,80,99.7,721,15245,2026-12-27T10:02:00.012Z,https://p2pie.com/exchangers/1wm
-899,4ex.cash,active,reliable,85,99.7,721,4,2026-12-27T10:02:00.012Z,https://p2pie.com/exchangers/4exchange
-1017,ArmChange,active,reliable,80,99.7,721,238,2026-12-27T10:02:00.012Z,https://p2pie.com/exchangers/arm-change
-2100,Citykripto,active,verified,65,99.7,721,99,2026-12-27T10:02:00.012Z,https://p2pie.com/exchangers/citykripto-com
-1482,Coinfy,active,reliable,81,99.7,721,1388,2026-12-27T10:02:00.012Z,https://p2pie.com/exchangers/coinfy
-1374,ExBaza,active,reliable,80,99.7,721,712,2026-12-27T10:02:00.012Z,https://p2pie.com/exchangers/exbaza
-1414,Exchnage,active,unknown,35,99.7,721,62,2026-12-27T10:02:00.012Z,https://p2pie.com/exchangers/exchnage
-1012,FixedFloat,active,reliable,80,99.7,721,4037,2026-12-27T10:02:00.012Z,https://p2pie.com/exchangers/fixed-float
-1253,FlashObmen,active,reliable,85,99.7,721,1284,2026-12-27T10:02:00.012Z,https://p2pie.com/exchangers/flash-obmen
-2139,Formula Cash,active,unknown,40,99.7,721,15,2026-12-27T10:02:00.012Z,https://p2pie.com/exchangers/formula-cash
-2330,Inkognitoswap-Com,active,verified,58,99.7,721,44,2026-12-27T10:02:00.012Z,https://p2pie.com/exchangers/inkognitoswap-com
-2163,Loancryptobank-Com,active,unknown,15,99.7,384,24,2026-12-27T10:02:00.012Z,https://p2pie.com/exchangers/loancryptobank-com
-1540,Metka,active,reliable,73,99.7,721,2089,2026-12-27T10:02:00.012Z,https://p2pie.com/exchangers/metka
-2010,NafaChange,active,unknown,25,99.7,384,1521,2026-12-27T10:02:00.012Z,https://p2pie.com/exchangers/nafachange
-2047,NextBit,active,reliable,78,99.7,721,6236,2026-12-27T10:02:00.012Z,https://p2pie.com/exchangers/nextbit
-2308,TopCash,active,reliable,75,99.7,721,27,2026-12-27T10:02:00.012Z,https://p2pie.com/exchangers/topcash24-me
-2262,Киты,active,reliable,70,99.7,721,1085,2026-12-27T10:02:00.012Z,https://p2pie.com/exchangers/whales-pro
-2157,Котлета,active,verified,68,99.7,721,2222,2026-12-27T10:02:00.012Z,https://p2pie.com/exchangers/kotleta-gg
-1538,BelkaPay,active,verified,67,99.6,721,184,2026-12-27T10:02:00.012Z,https://p2pie.com/exchangers/belka-pay
-2342,Dram Exchange,active,unknown,31,99.6,721,12274,2026-12-27T10:02:00.012Z,https://p2pie.com/exchangers/dramexchange
-2135,FaceExchange,active,reliable,80,99.6,721,133,2026-12-27T10:02:00.012Z,https://p2pie.com/exchangers/faceexchange-net
-1290,Fastex,active,verified,58,99.6,721,7792,2026-12-27T10:02:00.012Z,https://p2pie.com/exchangers/fastex
-2143,Garantiya,active,reliable,82,99.6,721,1100,2026-12-27T10:02:00.012Z,https://p2pie.com/exchangers/garantiya-cc
-1405,Nordex,active,reliable,80,99.6,721,582,2026-12-27T10:02:00.012Z,https://p2pie.com/exchangers/nordex
-1214,Onemoment,active,reliable,85,99.6,721,3933,2026-12-27T10:02:00.012Z,https://p2pie.com/exchangers/onemoment
-993,Pocket-Exchange,active,reliable,85,99.6,721,2156,2026-12-27T10:02:00.012Z,https://p2pie.com/exchangers/pocket-exchange
-1393,Sova,active,reliable,80,99.6,721,2569,2026-12-27T10:02:00.012Z,https://p2pie.com/exchangers/sova
-2319,Swop,active,verified,59,99.6,721,2818,2026-12-27T10:02:00.012Z,https://p2pie.com/exchangers/swop-is
-2247,System Exchange,active,verified,59,99.6,721,210,2026-12-27T10:02:00.012Z,https://p2pie.com/exchangers/system-exchange
-1408,YesObmen,active,reliable,75,99.6,721,1059,2026-12-27T10:02:00.012Z,https://p2pie.com/exchangers/yesobmen
-1003,E-Obmen,active,reliable,95,99.5,429,140,2026-12-27T10:02:00.012Z,https://p2pie.com/exchangers/e-obmen
-1353,OB-Men,active,reliable,100,99.5,424,11,2026-12-27T10:02:00.012Z,https://p2pie.com/exchangers/ob-men
-2315,BetaTransfer,suspended,reliable,80,99.4,721,22,2026-12-27T10:02:00.012Z,https://p2pie.com/exchangers/betatransfer-org
-1330,CashOut,active,verified,45,99.4,721,71,2026-12-27T10:02:00.012Z,https://p2pie.com/exchangers/cashout
-942,CoinStart,active,reliable,85,99.4,721,2185,2026-12-27T10:02:00.012Z,https://p2pie.com/exchangers/coin-start
-2104,Colibripay-PW,active,unknown,30,99.4,721,308,2026-12-27T10:02:00.012Z,https://p2pie.com/exchangers/colibripay-pw
-1201,Cosmo Changer,active,reliable,80,99.4,721,4645,2026-12-27T10:02:00.012Z,https://p2pie.com/exchangers/cosmo-changer
-1383,IchangeOne,active,reliable,75,99.4,721,42,2026-12-27T10:02:00.012Z,https://p2pie.com/exchangers/ichange
-1564,KZ-007,active,reliable,80,99.4,721,9784,2026-12-27T10:02:00.012Z,https://p2pie.com/exchangers/kz-007
-1301,Ru-Change,active,reliable,75,99.4,721,270,2026-12-27T10:02:00.012Z,https://p2pie.com/exchangers/ru-change
-908,365Cash,active,reliable,80,99.3,721,997,2026-12-27T10:02:00.012Z,https://p2pie.com/exchangers/365-cash
-1368,Cripta,active,verified,45,99.3,721,980,2026-12-27T10:02:00.012Z,https://p2pie.com/exchangers/cripta
-1006,Echange,active,reliable,79,99.3,721,20,2026-12-27T10:02:00.012Z,https://p2pie.com/exchangers/echange
-1597,ExWhite,active,reliable,80,99.3,721,957,2026-12-27T10:02:00.012Z,https://p2pie.com/exchangers/ex-white
-1116,Tochka Obmena,active,unknown,15,99.3,429,124,2026-12-27T10:02:00.012Z,https://p2pie.com/exchangers/tochka-obmena
-1635,UmaPay,active,reliable,75,99.3,721,512,2026-12-27T10:02:00.012Z,https://p2pie.com/exchangers/uma-pay
-1464,Appbit,active,reliable,75,99.2,721,12663,2026-12-27T10:02:00.012Z,https://p2pie.com/exchangers/appbit
-1433,Atchange,active,verified,67,99.2,721,22,2026-12-27T10:02:00.012Z,https://p2pie.com/exchangers/atchange
-1653,Bit-Flaming,active,verified,69,99.2,721,7901,2026-12-27T10:02:00.012Z,https://p2pie.com/exchangers/bit-flaming
-2344,Bitkov.net,active,unknown,33,99.2,721,41,2026-12-27T10:02:00.012Z,https://p2pie.com/exchangers/bitkov
-1575,CryptoGin,active,reliable,78,99.2,721,7055,2026-12-27T10:02:00.012Z,https://p2pie.com/exchangers/crypto-gin
-2113,Cryptomat-CC,active,unknown,25,99.2,360,1005,2026-12-27T10:02:00.012Z,https://p2pie.com/exchangers/cryptomat-cc
-1580,More-EX,active,verified,65,99.2,721,1770,2026-12-27T10:02:00.012Z,https://p2pie.com/exchangers/more-ex
-2016,MultiVal,active,reliable,75,99.2,721,13051,2026-12-27T10:02:00.012Z,https://p2pie.com/exchangers/multival
-2176,NameToken,active,reliable,71,99.2,721,51,2026-12-27T10:02:00.012Z,https://p2pie.com/exchangers/nametoken-pro
-1319,ObmenoFF,active,reliable,85,99.2,721,9055,2026-12-27T10:02:00.012Z,https://p2pie.com/exchangers/obmenoff
-2200,Safexchange,active,verified,66,99.2,721,437,2026-12-27T10:02:00.012Z,https://p2pie.com/exchangers/safexchange-pro
-2239,Yzex,active,verified,62,99.2,721,33,2026-12-27T10:02:00.012Z,https://p2pie.com/exchangers/yzex-co
-886,Биток777,active,reliable,85,99.2,721,23415,2026-12-27T10:02:00.012Z,https://p2pie.com/exchangers/bitok-777
-2094,BossExchange,suspended,reliable,72,99,721,316,2026-12-27T10:02:00.012Z,https://p2pie.com/exchangers/bossexchange-pro
-2109,Cryptogene,active,verified,55,99,721,155,2026-12-27T10:02:00.012Z,https://p2pie.com/exchangers/cryptogene-pro
-1370,Cryptokacca,active,verified,51,99,721,8,2026-12-27T10:02:00.012Z,https://p2pie.com/exchangers/cryptokacca
-2112,Cryptokzn,active,verified,59,99,721,94,2026-12-27T10:02:00.012Z,https://p2pie.com/exchangers/cryptokzn-ru
-2030,LovanPay,active,reliable,80,99,721,4097,2026-12-27T10:02:00.012Z,https://p2pie.com/exchangers/lovanpay
-1119,Receive Money,active,reliable,80,99,721,4981,2026-12-27T10:02:00.012Z,https://p2pie.com/exchangers/receive-money
-1004,CoinPayMaster,active,reliable,85,98.9,721,4617,2026-12-27T10:02:00.012Z,https://p2pie.com/exchangers/coin-pay-master
-2194,RBank,active,verified,49,98.9,721,1051,2026-12-27T10:02:00.012Z,https://p2pie.com/exchangers/rbankexchange-io
-1423,Ecash,active,reliable,78,98.8,721,4924,2026-12-27T10:02:00.012Z,https://p2pie.com/exchangers/ecash
-1381,GrumBot,active,reliable,75,98.8,721,3649,2026-12-27T10:02:00.012Z,https://p2pie.com/exchangers/grumbot
-947,HASchange,active,reliable,85,98.8,721,325,2026-12-27T10:02:00.012Z,https://p2pie.com/exchangers/haschange
-1430,Mitninskii,active,verified,47,98.8,721,80,2026-12-27T10:02:00.012Z,https://p2pie.com/exchangers/mitninskii
-1001,Vip-Obmen,active,unknown,15,98.8,429,102,2026-12-27T10:02:00.012Z,https://p2pie.com/exchangers/vip-obmen
-980,7Money,active,reliable,85,98.6,721,107,2026-12-27T10:02:00.012Z,https://p2pie.com/exchangers/7money
-1544,Nova Change,active,verified,57,98.6,424,52,2026-12-27T10:02:00.012Z,https://p2pie.com/exchangers/nova-change
-1621,Pkr-2dollar,active,unknown,15,98.6,424,142,2026-12-27T10:02:00.012Z,https://p2pie.com/exchangers/pkr-2dollar
-2052,Swex,active,verified,59,98.6,721,381,2026-12-27T10:02:00.012Z,https://p2pie.com/exchangers/swex
-1163,WikiPays,suspended,verified,62,98.6,721,336,2026-12-27T10:02:00.012Z,https://p2pie.com/exchangers/wiki-pays
-1288,WmMoney,active,reliable,80,98.6,721,9881,2026-12-27T10:02:00.012Z,https://p2pie.com/exchangers/wm-money
-1225,Coin-Bank,active,reliable,85,98.5,721,289,2026-12-27T10:02:00.012Z,https://p2pie.com/exchangers/coin-bank
-1565,CoinFusion,suspended,verified,69,98.5,721,189,2026-12-27T10:02:00.012Z,https://p2pie.com/exchangers/coinfusion
-1504,First-Btc,active,reliable,75,98.5,721,20805,2026-12-27T10:02:00.012Z,https://p2pie.com/exchangers/first-btc
-1478,Kingsexchange,active,reliable,75,98.5,721,3445,2026-12-27T10:02:00.012Z,https://p2pie.com/exchangers/kingsexchange
-1292,Westchange,active,reliable,85,98.5,721,79,2026-12-27T10:02:00.012Z,https://p2pie.com/exchangers/westchange
-1339,Cryptobar,active,reliable,100,98.3,721,206,2026-12-27T10:02:00.012Z,https://p2pie.com/exchangers/cryptobar
-1699,EasyBit,active,reliable,74,98.3,721,1778,2026-12-27T10:02:00.012Z,https://p2pie.com/exchangers/easy-bit
-1595,Exdex,active,verified,64,98.3,721,532,2026-12-27T10:02:00.012Z,https://p2pie.com/exchangers/exdex
-1394,SpbWMCasher,active,unknown,40,98.3,721,10205,2026-12-27T10:02:00.012Z,https://p2pie.com/exchangers/spb-wm-casher
-2296,Kms-Exchange,suspended,reliable,87,98.2,384,196,2026-12-27T10:02:00.012Z,https://p2pie.com/exchangers/kms-exchange-com
-1469,KupitMan,active,reliable,75,98.2,721,1830,2026-12-27T10:02:00.012Z,https://p2pie.com/exchangers/kupitman
-1406,Paynote,active,reliable,73,98.2,721,393,2026-12-27T10:02:00.012Z,https://p2pie.com/exchangers/paynote
-2234,XMoney,active,reliable,80,98.2,721,146,2026-12-27T10:02:00.012Z,https://p2pie.com/exchangers/xmoney-su
-892,Best Obmen,active,reliable,75,98.1,721,16323,2026-12-27T10:02:00.012Z,https://p2pie.com/exchangers/best-obmen
-1454,Epichange,active,reliable,76,98.1,721,639,2026-12-27T10:02:00.012Z,https://p2pie.com/exchangers/epichange
-1156,Wmsim,active,verified,50,98.1,429,443,2026-12-27T10:02:00.012Z,https://p2pie.com/exchangers/wmsim
-1501,WX-Money,active,reliable,80,98.1,721,7850,2026-12-27T10:02:00.012Z,https://p2pie.com/exchangers/wx-money
-1400,CoinTok,suspended,reliable,70,97.9,721,928,2026-12-27T10:02:00.012Z,https://p2pie.com/exchangers/cointok
-2114,Cryptomonitor,active,verified,60,97.9,721,2359,2026-12-27T10:02:00.012Z,https://p2pie.com/exchangers/cryptomonitor-info
-927,GeeExchange,active,reliable,80,97.9,721,3997,2026-12-27T10:02:00.012Z,https://p2pie.com/exchangers/gee-exchange
-1581,Kursov24,active,reliable,80,97.9,721,1812,2026-12-27T10:02:00.012Z,https://p2pie.com/exchangers/kursov-24
-1413,24-Bitbank,active,reliable,85,97.8,721,686,2026-12-27T10:02:00.012Z,https://p2pie.com/exchangers/24-bitbank
-2399,OnixCash,active,verified,55,97.7,133,19089,2026-12-27T10:02:00.012Z,https://p2pie.com/exchangers/onixcash
-1660,Market Coin,suspended,reliable,80,97.6,721,710,2026-12-27T10:02:00.012Z,https://p2pie.com/exchangers/market-coin
-1129,Transfer-24,active,reliable,85,97.6,721,2778,2026-12-27T10:02:00.012Z,https://p2pie.com/exchangers/transfer-24
-1362,BitCash,active,reliable,84,97.5,721,483,2026-12-27T10:02:00.012Z,https://p2pie.com/exchangers/bitcash
-2307,Exchange Express,active,reliable,80,97.4,721,4077,2026-12-27T10:02:00.012Z,https://p2pie.com/exchangers/exchange-express
-2131,Exchanger Exchange,active,verified,48,97.4,721,337,2026-12-27T10:02:00.012Z,https://p2pie.com/exchangers/exchanger-exchange
-1493,Exchanging-App,active,unknown,25,97.2,424,70,2026-12-27T10:02:00.012Z,https://p2pie.com/exchangers/exchanging-app
-2197,Rfl-Exchange,active,unknown,25,97.2,721,811,2026-12-27T10:02:00.012Z,https://p2pie.com/exchangers/rfl-exchange
-2348,AlwaysChange24,active,unknown,40,97.1,721,1417,2026-12-27T10:02:00.012Z,https://p2pie.com/exchangers/alwayschange24
-2322,NixExchange,active,reliable,75,97.1,721,116,2026-12-27T10:02:00.012Z,https://p2pie.com/exchangers/ne1-nixexchange-net
-2312,Revbit-Net,active,verified,62,97.1,721,2702,2026-12-27T10:02:00.012Z,https://p2pie.com/exchangers/revbit-net
-2313,Thegrail Exchange,active,verified,52,96.9,721,2142,2026-12-27T10:02:00.012Z,https://p2pie.com/exchangers/thegrail-exchange
-2202,Sapsanex-CC,active,verified,48,96.8,721,513,2026-12-27T10:02:00.012Z,https://p2pie.com/exchangers/sapsanex-cc
-2072,100Coins,active,verified,65,96.7,721,200,2026-12-27T10:02:00.012Z,https://p2pie.com/exchangers/100coins-io
-1159,Kassa,active,unknown,10,96.7,721,2317,2026-12-27T10:02:00.012Z,https://p2pie.com/exchangers/kassa
-865,100btc Kiev,active,verified,69,96.5,429,200,2026-12-27T10:02:00.012Z,https://p2pie.com/exchangers/100btc-kiev
-2075,Alfin,active,unknown,40,96.5,721,108,2026-12-27T10:02:00.012Z,https://p2pie.com/exchangers/alfin-pro
-1351,Tyt,active,unknown,30,96.5,424,205,2026-12-27T10:02:00.012Z,https://p2pie.com/exchangers/tyt
-2259,AltSwap,active,verified,69,96.4,721,1279,2026-12-27T10:02:00.012Z,https://p2pie.com/exchangers/altswap-cc
-2144,GetBit,active,reliable,77,96.4,721,628,2026-12-27T10:02:00.012Z,https://p2pie.com/exchangers/getbit-exchange
-2155,KeysTop,active,verified,66,96.4,721,2271,2026-12-27T10:02:00.012Z,https://p2pie.com/exchangers/keys-top
-1596,1Million,suspended,reliable,81,96.3,721,65,2026-12-27T10:02:00.012Z,https://p2pie.com/exchangers/1million
-2111,Cryptojet,active,reliable,71,96.1,721,136,2026-12-27T10:02:00.012Z,https://p2pie.com/exchangers/cryptojet-one
-2309,Wirebit-Net,active,verified,67,96.1,721,16,2026-12-27T10:02:00.012Z,https://p2pie.com/exchangers/wirebit-net
-2118,Daeo-Pro,active,reliable,82,96,721,183,2026-12-27T10:02:00.012Z,https://p2pie.com/exchangers/daeo-pro
-2270,MirExchange24,active,verified,54,96,721,26,2026-12-27T10:02:00.012Z,https://p2pie.com/exchangers/mirexchange24-io
-1453,Cryptolavka,active,reliable,80,95.8,721,1229,2026-12-27T10:02:00.012Z,https://p2pie.com/exchangers/cryptolavka
-2351,21century,active,unknown,29,95.7,721,383,2026-12-27T10:02:00.012Z,https://p2pie.com/exchangers/21century
-2195,Redmoonex,active,unknown,27,95.7,721,212,2026-12-27T10:02:00.012Z,https://p2pie.com/exchangers/redmoonex-com
-2277,BitPayes,active,reliable,75,95.6,721,75,2026-12-27T10:02:00.012Z,https://p2pie.com/exchangers/bitpayes-org
-1495,Btc-2pay,active,reliable,85,95.6,721,9473,2026-12-27T10:02:00.012Z,https://p2pie.com/exchangers/btc-2pay
-921,YoChange,active,reliable,85,95.6,721,2153,2026-12-27T10:02:00.012Z,https://p2pie.com/exchangers/yo-change
-1187,CoinShop24,active,reliable,100,95.4,721,2316,2026-12-27T10:02:00.012Z,https://p2pie.com/exchangers/coinshop24
-2154,In-Out,active,unknown,42,95.4,721,536,2026-12-27T10:02:00.012Z,https://p2pie.com/exchangers/inout-exchange-com
-2199,RunToRam,active,reliable,72,95.3,721,591,2026-12-27T10:02:00.012Z,https://p2pie.com/exchangers/runtoram-com
-1632,Bit-Kit,active,verified,68,95.1,721,4046,2026-12-27T10:02:00.012Z,https://p2pie.com/exchangers/bit-kit
-2158,Kriptomenyalka-Com,active,unknown,10,95.1,721,1756,2026-12-27T10:02:00.012Z,https://p2pie.com/exchangers/kriptomenyalka-com
-2273,Finansovich Exchange,active,unknown,41,95,721,340,2026-12-27T10:02:00.012Z,https://p2pie.com/exchangers/finansovich-exchange-com
-2209,Sphera-Exchange,suspended,unknown,20,95,721,649,2026-12-27T10:02:00.012Z,https://p2pie.com/exchangers/sphera-exchange-com
-1432,Digichanger,active,reliable,77,94.6,721,487,2026-12-27T10:02:00.012Z,https://p2pie.com/exchangers/digichanger
-1280,EezyCash,active,reliable,85,94.6,721,2417,2026-12-27T10:02:00.012Z,https://p2pie.com/exchangers/eezycash
-2179,Nolimit,suspended,verified,58,94.6,721,7,2026-12-27T06:02:00.002Z,https://p2pie.com/exchangers/nolimit-cc
-2137,Fehupay-Com,active,unknown,30,94.5,384,102,2026-12-27T10:02:00.012Z,https://p2pie.com/exchangers/fehupay-com
-1535,Сатоши,active,reliable,75,94.2,721,18323,2026-12-27T10:02:00.012Z,https://p2pie.com/exchangers/satoshi
-1427,MoneyPort,active,unknown,33,93.8,721,251,2026-12-27T10:02:00.012Z,https://p2pie.com/exchangers/moneyport
-1557,Moon Light,suspended,verified,67,93.8,721,3123,2026-12-27T10:02:00.012Z,https://p2pie.com/exchangers/moon-light
-2248,Spaceswap-CC,active,verified,45,93.1,721,1170,2026-12-27T10:02:00.012Z,https://p2pie.com/exchangers/spaceswap-cc
-2133,Exswaping,active,verified,54,92.8,721,1942,2026-12-27T10:02:00.012Z,https://p2pie.com/exchangers/exswaping-com
-1590,Crystal-Trade,suspended,verified,65,92.6,721,4211,2026-12-27T10:02:00.012Z,https://p2pie.com/exchangers/crystal-trade
-2335,Drakkar Exchange,suspended,verified,52,92.6,721,1951,2026-12-26T00:02:00.023Z,https://p2pie.com/exchangers/drakkar-exchange
-1434,FloatChange,active,reliable,81,92.4,721,1700,2026-12-27T10:02:00.012Z,https://p2pie.com/exchangers/floatchange
-1153,Platov,active,reliable,85,91.7,721,2596,2026-12-27T10:02:00.012Z,https://p2pie.com/exchangers/platov
-2211,Swapbit,active,unknown,24,91,721,248,2026-12-27T10:02:00.012Z,https://p2pie.com/exchangers/swapbit-pro
-1703,Change Project,active,reliable,70,90.8,721,3240,2026-12-27T10:02:00.012Z,https://p2pie.com/exchangers/change-project
-1361,Atpayz,suspended,reliable,72,90.7,721,193,2026-12-25T21:02:00.009Z,https://p2pie.com/exchangers/atpayz
-1555,iziBTC,active,reliable,85,90.2,721,5226,2026-12-27T10:02:00.012Z,https://p2pie.com/exchangers/izi-btc
-1419,Зеленая Свеча,active,unknown,40,89.9,721,48,2026-12-27T10:02:00.012Z,https://p2pie.com/exchangers/green-obmenka
-2182,One-Bro,suspended,verified,47,89.7,721,1897,2026-12-27T04:02:00.009Z,https://p2pie.com/exchangers/one-bro-org
-1401,CoolCoin,active,reliable,85,89.6,721,4179,2026-12-27T10:02:00.012Z,https://p2pie.com/exchangers/coolcoin
-1623,ExchangeMafia,suspended,unknown,33,89.6,721,281,2026-12-27T10:02:00.012Z,https://p2pie.com/exchangers/exchange-mafia
-2140,FpsMoscow,active,verified,60,89.3,721,42,2026-12-27T10:02:00.012Z,https://p2pie.com/exchangers/fps-moscow
-1613,Payex-24,active,reliable,79,89.3,721,6919,2026-12-27T10:02:00.012Z,https://p2pie.com/exchangers/payex-24
-1366,Cash-Bit,active,reliable,80,88.8,721,3351,2026-12-27T10:02:00.012Z,https://p2pie.com/exchangers/cash-bit
-987,Bro-Exchange,active,reliable,80,88.5,721,877,2026-12-27T10:02:00.012Z,https://p2pie.com/exchangers/bro-exchange
-1200,CoinsBlack,active,reliable,80,88.2,721,20282,2026-12-27T10:02:00.012Z,https://p2pie.com/exchangers/coinsblack
-1203,Ферма,active,reliable,85,88.1,721,3375,2026-12-27T10:02:00.012Z,https://p2pie.com/exchangers/ferma
-1302,GramBit,active,reliable,80,87.9,721,3839,2026-12-27T10:02:00.012Z,https://p2pie.com/exchangers/grambit
-2217,TimeSale,active,reliable,70,87.4,721,26,2026-12-27T10:02:00.012Z,https://p2pie.com/exchangers/timesale-top
-2256,BullsChange,active,verified,56,87.2,721,852,2026-12-27T10:02:00.012Z,https://p2pie.com/exchangers/bullschange-com
-1672,CryptoPolis,active,reliable,85,87.1,721,1933,2026-12-27T10:02:00.012Z,https://p2pie.com/exchangers/crypto-polis
-2059,Razmen,active,reliable,73,87,721,601,2026-12-27T10:02:00.012Z,https://p2pie.com/exchangers/razmen
-1407,Yaobmen,active,reliable,80,86.3,721,1102,2026-12-27T10:02:00.012Z,https://p2pie.com/exchangers/yaobmen
-1176,Crybex,active,reliable,90,85.4,721,2152,2026-12-27T10:02:00.012Z,https://p2pie.com/exchangers/crybex
-2327,Waybit-PL,active,reliable,80,85.2,721,10770,2026-12-27T10:02:00.012Z,https://p2pie.com/exchangers/waybit-pl
-2173,MtEx,suspended,verified,57,84.9,721,4411,2026-12-26T20:02:00.001Z,https://p2pie.com/exchangers/mt-exchange
-1220,EX-Bank,active,verified,65,84.6,721,4102,2026-12-27T10:02:00.012Z,https://p2pie.com/exchangers/ex-bank
-1451,Fury-Exchange,suspended,unknown,42,84.5,721,4211,2026-12-25T22:02:00.001Z,https://p2pie.com/exchangers/fury-exchange
-1607,Mario,active,verified,62,84,721,35,2026-12-27T10:02:00.012Z,https://p2pie.com/exchangers/mario
-2398,Brothers Exchange,active,verified,48,83.6,432,983,2026-12-27T10:02:00.012Z,https://p2pie.com/exchangers/brothers
-1536,Crypto Trans,active,reliable,74,82.7,721,2901,2026-12-27T10:02:00.012Z,https://p2pie.com/exchangers/crypto-trans
-1583,Obmen-One,active,reliable,78,82.2,721,159,2026-12-27T10:02:00.012Z,https://p2pie.com/exchangers/obmen-one
-2078,AzimutExchange,active,unknown,41,80.6,721,57,2026-12-27T10:02:00.012Z,https://p2pie.com/exchangers/azimutexchange-com
-1369,Crypik,active,unknown,40,79.9,721,4405,2026-12-27T10:02:00.012Z,https://p2pie.com/exchangers/crypik
-2228,WMBlr,active,reliable,75,75.2,721,1919,2026-12-27T10:02:00.012Z,https://p2pie.com/exchangers/wmblr-ru
-855,N-Change,suspended,unknown,35,73.4,721,6,2026-12-26T08:02:00.014Z,https://p2pie.com/exchangers/n-change
-2205,Sellbuycoin-IO,active,unknown,10,71.7,721,5311,2026-12-27T10:02:00.012Z,https://p2pie.com/exchangers/sellbuycoin-io
-2116,CryptoWolves,active,verified,56,68.1,721,81,2026-12-27T10:02:00.012Z,https://p2pie.com/exchangers/cryptowolves-io
-2258,Bigchange,active,verified,54,66.3,721,52,2026-12-27T10:02:00.012Z,https://p2pie.com/exchangers/bigchange-pro
-2079,Banan,active,unknown,19,65.3,721,285,2026-12-27T10:02:00.012Z,https://p2pie.com/exchangers/banan-cc
-2287,Groza-IO,active,unknown,27,63.7,721,455,2026-12-27T10:02:00.012Z,https://p2pie.com/exchangers/groza-io
-2266,Prime-Exchange,active,reliable,74,63.5,721,75,2026-12-27T10:02:00.012Z,https://p2pie.com/exchangers/prime-exchange-io
-2180,NotonlyExchange,active,unknown,42,62,721,10,2026-12-27T10:02:00.012Z,https://p2pie.com/exchangers/notonlyexchange-com
-2291,Plannex-Org,active,unknown,33,60.3,721,69,2026-12-27T10:02:00.012Z,https://p2pie.com/exchangers/plannex-org
-2042,SafuExchange,suspended,reliable,72,57.4,721,701,2026-12-27T10:02:00.012Z,https://p2pie.com/exchangers/safuexchange
-1281,Coco-Pay,active,unknown,40,57.1,721,163,2026-12-27T10:02:00.012Z,https://p2pie.com/exchangers/coco-pay
-2267,Cooperation,active,verified,62,57.1,721,226,2026-12-27T10:02:00.012Z,https://p2pie.com/exchangers/cooperation-click
-2073,24Exchange,active,verified,47,56.4,721,459,2026-12-27T10:02:00.012Z,https://p2pie.com/exchangers/24-exchange
-2295,Novobitex-Com,active,unknown,10,54.9,721,58,2026-12-27T10:02:00.012Z,https://p2pie.com/exchangers/novobitex-com
-1458,Strela,suspended,verified,58,53.7,721,82,2026-12-26T16:02:00.002Z,https://p2pie.com/exchangers/strl-x-chng
-2249,Buy-Now,active,unknown,38,53.5,721,463,2026-12-27T10:02:00.012Z,https://p2pie.com/exchangers/buy-now-pro
-1461,Bitwisex,active,reliable,70,48,721,80,2026-12-27T10:02:00.012Z,https://p2pie.com/exchangers/bitwisex
-2274,YodaObmen,active,unknown,25,47,721,35,2026-12-27T10:02:00.012Z,https://p2pie.com/exchangers/yodaobmen-com
-1578,Best Kurs,suspended,reliable,80,46.7,721,109,2026-12-27T10:02:00.012Z,https://p2pie.com/exchangers/best-kurs-24
-1390,Obama,suspended,unknown,21,45.6,721,105,2026-12-27T03:02:00.003Z,https://p2pie.com/exchangers/obama
-1652,Good-Boy,active,verified,64,44.8,721,30,2026-12-27T10:02:00.012Z,https://p2pie.com/exchangers/good-boy-swap
-1448,16Тонн,suspended,unknown,18,44.7,721,74,2026-12-26T20:02:00.001Z,https://p2pie.com/exchangers/16-tonn
-1274,Best Wallet,suspended,verified,54,43.1,721,17,2026-12-26T07:02:00.002Z,https://p2pie.com/exchangers/best-wallet
-2142,GambitExchange,suspended,unknown,16,42.4,721,71,2026-12-26T22:02:00.003Z,https://p2pie.com/exchangers/gambitexchange-com
-1336,Шахта,suspended,reliable,75,42.4,721,324,2026-12-26T21:02:00.002Z,https://p2pie.com/exchangers/mine
-2326,GO-GO,suspended,verified,58,40.9,721,2173,2026-12-27T02:02:00.002Z,https://p2pie.com/exchangers/go-go-exchange
-2127,Elvira Exchange,suspended,unknown,43,40.6,721,204,2026-12-27T10:02:00.012Z,https://p2pie.com/exchangers/elvira-exchange
-2349,GoodExchange,suspended,verified,51,38.8,721,479,2026-12-26T22:02:00.003Z,https://p2pie.com/exchangers/goodexchange
-1606,Cash-Box,active,reliable,80,37.2,721,136,2026-12-27T10:02:00.012Z,https://p2pie.com/exchangers/cash-box
-2337,BitcoinShark,suspended,verified,50,36.6,721,11,2026-12-26T16:02:00.002Z,https://p2pie.com/exchangers/bitcoinshark-exchange
-2152,IKS Exchange,active,unknown,25,34.1,721,2,2026-12-27T10:02:00.012Z,https://p2pie.com/exchangers/iks-exchange
-2201,Samurai,suspended,unknown,0,30.8,721,82,2026-12-26T23:02:00.002Z,https://p2pie.com/exchangers/samuraiexchange-com
-2187,PonyBit,suspended,verified,57,28.8,721,18,2026-12-26T18:02:00.001Z,https://p2pie.com/exchangers/ponybit-ru
-1415,24Obmin,suspended,unknown,25,24,721,23,2026-12-25T17:02:00.007Z,https://p2pie.com/exchangers/24-obmin
-988,Big-Changer,suspended,unknown,20,24,429,2,2026-12-26T15:02:00.001Z,https://p2pie.com/exchangers/big-changer
-1506,Pay-Exchanger,suspended,unknown,5,19.8,424,8,2026-12-27T08:02:00.001Z,https://p2pie.com/exchangers/pay-exchanger
-2264,Almazex-Com,suspended,unknown,0,18.3,721,33,2026-12-25T15:02:00.001Z,https://p2pie.com/exchangers/almazex-com
-1620,1Tab,suspended,unknown,20,17.3,721,8,2026-12-27T08:02:00.001Z,https://p2pie.com/exchangers/1tab
-1357,Pocketbank,suspended,reliable,70,16.1,721,74,2026-12-26T08:02:00.014Z,https://p2pie.com/exchangers/pocketbank
-1050,BitHunter,suspended,unknown,30,13.3,721,0,2026-12-27T06:02:00.002Z,https://p2pie.com/exchangers/bit-hunter
+2343,100 Dollars,active,unknown,38,100,721,12138,2026-12-28T10:02:00.010Z,https://p2pie.com/exchangers/100dollars
+2397,13 EXCHANGER,active,verified,50,100,640,1840,2026-12-28T10:02:00.010Z,https://p2pie.com/exchangers/13xchanger
+1355,24-WM,active,unknown,20,100,448,26,2026-12-28T10:02:00.010Z,https://p2pie.com/exchangers/24-wm
+1637,7Pay,active,reliable,90,100,407,314,2026-12-28T09:02:00.004Z,https://p2pie.com/exchangers/7pay
+1474,818,active,unknown,10,100,721,2673,2026-12-28T10:02:00.010Z,https://p2pie.com/exchangers/818
+2286,Axo-Cash,active,verified,69,100,721,2062,2026-12-28T10:02:00.010Z,https://p2pie.com/exchangers/axo-cash
+2083,Bitbox-PW,active,unknown,34,100,721,665,2026-12-28T10:02:00.010Z,https://p2pie.com/exchangers/bitbox-pw
+1100,BitExchanger,active,verified,59,100,721,365,2026-12-28T10:02:00.010Z,https://p2pie.com/exchangers/bit-exchanger
+1080,Coindrop,active,reliable,85,100,721,3040,2026-12-28T10:02:00.010Z,https://p2pie.com/exchangers/coindrop
+859,CryptoBox,active,verified,60,100,721,31,2026-12-28T10:02:00.010Z,https://p2pie.com/exchangers/crypto-box
+1444,Cryptofiat.Finance,active,unknown,44,100,721,6,2026-12-28T10:02:00.010Z,https://p2pie.com/exchangers/cryptofiat
+2119,Darken-Vip,active,verified,62,100,408,2658,2026-12-28T10:02:00.010Z,https://p2pie.com/exchangers/darken-vip
+974,Delets,active,reliable,75,100,721,2437,2026-12-28T10:02:00.010Z,https://p2pie.com/exchangers/delets
+1373,E-Change,active,reliable,75,100,721,5202,2026-12-28T10:02:00.010Z,https://p2pie.com/exchangers/e-change
+994,Elite Obmen,active,reliable,78,100,721,5674,2026-12-28T10:02:00.010Z,https://p2pie.com/exchangers/elite-obmen
+2333,Exchange Bizon,active,verified,55,100,721,237,2026-12-28T10:02:00.010Z,https://p2pie.com/exchangers/exchange-bizon-com
+1378,ExWm,active,reliable,85,100,721,16523,2026-12-28T10:02:00.010Z,https://p2pie.com/exchangers/exwm
+1385,Instabit,active,verified,69,100,721,54,2026-12-28T10:02:00.010Z,https://p2pie.com/exchangers/instabit
+1572,Mason-EX,active,verified,65,100,721,1161,2026-12-28T10:02:00.010Z,https://p2pie.com/exchangers/mason-ex
+1207,MasterChange,active,reliable,85,100,721,187,2026-12-28T10:02:00.010Z,https://p2pie.com/exchangers/master-change
+2181,Omegacrypto,active,verified,45,100,721,311,2026-12-28T10:02:00.010Z,https://p2pie.com/exchangers/omegacrypto-exchange
+1261,Paspar,active,reliable,83,100,721,159,2026-12-28T10:02:00.010Z,https://p2pie.com/exchangers/paspar
+2192,RamonCash,active,reliable,75,100,721,2388,2026-12-28T10:02:00.010Z,https://p2pie.com/exchangers/ramon-money
+1354,SuperChange,active,reliable,77,100,721,442,2026-12-28T10:02:00.010Z,https://p2pie.com/exchangers/superchange
+2350,Teddy Exchange,active,unknown,36,100,721,12259,2026-12-28T10:02:00.010Z,https://p2pie.com/exchangers/teddy-exchange
+883,Vobmenka,active,reliable,80,100,721,13824,2026-12-28T10:02:00.010Z,https://p2pie.com/exchangers/vobmenka
+882,WM-Sha,active,reliable,94,100,384,13,2026-12-28T10:02:00.010Z,https://p2pie.com/exchangers/wm-sha
+1075,Xchange-24,active,verified,67,100,453,61,2026-12-28T10:02:00.010Z,https://p2pie.com/exchangers/xchange-24
+2347,Bitrion,active,verified,46,99.9,721,1045,2026-12-28T10:02:00.010Z,https://p2pie.com/exchangers/bitrion
+1460,Bro,suspended,verified,50,99.9,721,1358,2026-12-28T10:02:00.010Z,https://p2pie.com/exchangers/bro
+2044,CashRocket,active,verified,63,99.9,721,9478,2026-12-28T10:02:00.010Z,https://p2pie.com/exchangers/cashrocket
+1276,Coin-Cat,active,reliable,85,99.9,721,2354,2026-12-28T10:02:00.010Z,https://p2pie.com/exchangers/coin-cat
+1165,Fast-WM,active,reliable,80,99.9,721,4475,2026-12-28T10:02:00.010Z,https://p2pie.com/exchangers/fast-wm
+2160,Lampabit,active,verified,55,99.9,721,639,2026-12-28T10:02:00.010Z,https://p2pie.com/exchangers/lampabit-com
+1569,Lets-Pay,active,reliable,78,99.9,721,366,2026-12-28T10:02:00.010Z,https://p2pie.com/exchangers/lets-pay
+2316,Local-Pay,active,reliable,85,99.9,721,243,2026-12-28T10:02:00.010Z,https://p2pie.com/exchangers/local-pay-com
+2346,moneto4ka,active,verified,52,99.9,721,12245,2026-12-28T10:02:00.010Z,https://p2pie.com/exchangers/moneto4ka
+1688,MultiKassa,active,reliable,76,99.9,721,1202,2026-12-28T10:02:00.010Z,https://p2pie.com/exchangers/multi-kassa
+1215,ObmenMoney,active,reliable,85,99.9,721,10715,2026-12-28T10:02:00.010Z,https://p2pie.com/exchangers/obmen-money
+2294,Pangeya Exchange,active,verified,45,99.9,721,211,2026-12-28T10:02:00.010Z,https://p2pie.com/exchangers/pangeya-exchange
+1534,W-Box,active,reliable,75,99.9,721,20188,2026-12-28T10:02:00.010Z,https://p2pie.com/exchangers/w-box
+2237,Xpoint,active,reliable,70,99.9,721,16,2026-12-28T10:02:00.010Z,https://p2pie.com/exchangers/xpoint-pro
+2163,Loancryptobank-Com,active,unknown,15,99.8,408,24,2026-12-28T10:02:00.010Z,https://p2pie.com/exchangers/loancryptobank-com
+1170,Mega Change,active,reliable,88,99.8,453,116,2026-12-28T10:02:00.010Z,https://p2pie.com/exchangers/mega-change
+2010,NafaChange,active,unknown,25,99.8,408,1521,2026-12-28T10:02:00.010Z,https://p2pie.com/exchangers/nafachange
+887,Vmex,active,reliable,98,99.8,453,10,2026-12-28T10:02:00.010Z,https://p2pie.com/exchangers/vmex
+1204,1Wm,active,reliable,80,99.7,721,15393,2026-12-28T10:02:00.010Z,https://p2pie.com/exchangers/1wm
+899,4ex.cash,active,reliable,85,99.7,721,4,2026-12-28T10:02:00.010Z,https://p2pie.com/exchangers/4exchange
+1017,ArmChange,active,reliable,80,99.7,721,238,2026-12-28T10:02:00.010Z,https://p2pie.com/exchangers/arm-change
+2100,Citykripto,active,verified,65,99.7,721,98,2026-12-28T10:02:00.010Z,https://p2pie.com/exchangers/citykripto-com
+1482,Coinfy,active,reliable,81,99.7,721,1385,2026-12-28T10:02:00.010Z,https://p2pie.com/exchangers/coinfy
+1374,ExBaza,active,reliable,80,99.7,721,712,2026-12-28T10:02:00.010Z,https://p2pie.com/exchangers/exbaza
+1414,Exchnage,active,unknown,35,99.7,721,62,2026-12-28T10:02:00.010Z,https://p2pie.com/exchangers/exchnage
+1012,FixedFloat,active,reliable,80,99.7,721,4027,2026-12-28T10:02:00.010Z,https://p2pie.com/exchangers/fixed-float
+1253,FlashObmen,active,reliable,85,99.7,721,1299,2026-12-28T10:02:00.010Z,https://p2pie.com/exchangers/flash-obmen
+2139,Formula Cash,active,unknown,40,99.7,721,15,2026-12-28T10:02:00.010Z,https://p2pie.com/exchangers/formula-cash
+2150,Hinadex,active,verified,50,99.7,721,3550,2026-12-28T08:02:00.012Z,https://p2pie.com/exchangers/hinadex-com
+2330,Inkognitoswap-Com,active,verified,58,99.7,721,44,2026-12-28T10:02:00.010Z,https://p2pie.com/exchangers/inkognitoswap-com
+1540,Metka,active,reliable,73,99.7,721,2088,2026-12-28T10:02:00.010Z,https://p2pie.com/exchangers/metka
+2047,NextBit,active,reliable,78,99.7,721,6246,2026-12-28T10:02:00.010Z,https://p2pie.com/exchangers/nextbit
+1301,Ru-Change,active,reliable,85,99.7,721,271,2026-12-28T10:02:00.010Z,https://p2pie.com/exchangers/ru-change
+2308,TopCash,active,reliable,75,99.7,721,27,2026-12-28T10:02:00.010Z,https://p2pie.com/exchangers/topcash24-me
+2262,Киты,active,reliable,70,99.7,721,1085,2026-12-28T10:02:00.010Z,https://p2pie.com/exchangers/whales-pro
+2157,Котлета,active,verified,68,99.7,721,2218,2026-12-28T10:02:00.010Z,https://p2pie.com/exchangers/kotleta-gg
+1538,BelkaPay,active,verified,67,99.6,721,184,2026-12-28T10:02:00.010Z,https://p2pie.com/exchangers/belka-pay
+2342,Dram Exchange,active,unknown,31,99.6,721,12273,2026-12-28T10:02:00.010Z,https://p2pie.com/exchangers/dramexchange
+1003,E-Obmen,active,reliable,95,99.6,453,140,2026-12-28T10:02:00.010Z,https://p2pie.com/exchangers/e-obmen
+2135,FaceExchange,active,reliable,70,99.6,721,125,2026-12-28T10:02:00.010Z,https://p2pie.com/exchangers/faceexchange-net
+1290,Fastex,active,verified,58,99.6,721,7985,2026-12-28T10:02:00.010Z,https://p2pie.com/exchangers/fastex
+2143,Garantiya,active,reliable,82,99.6,721,1077,2026-12-28T10:02:00.010Z,https://p2pie.com/exchangers/garantiya-cc
+1405,Nordex,active,reliable,80,99.6,721,599,2026-12-28T10:02:00.010Z,https://p2pie.com/exchangers/nordex
+1214,Onemoment,active,reliable,85,99.6,721,3933,2026-12-28T10:02:00.010Z,https://p2pie.com/exchangers/onemoment
+993,Pocket-Exchange,active,reliable,85,99.6,721,2151,2026-12-28T10:02:00.010Z,https://p2pie.com/exchangers/pocket-exchange
+1393,Sova,active,reliable,85,99.6,721,2565,2026-12-28T10:02:00.010Z,https://p2pie.com/exchangers/sova
+2319,Swop,active,verified,59,99.6,721,2818,2026-12-28T10:02:00.010Z,https://p2pie.com/exchangers/swop-is
+2247,System Exchange,active,verified,59,99.6,721,210,2026-12-28T10:02:00.010Z,https://p2pie.com/exchangers/system-exchange
+1408,YesObmen,active,reliable,75,99.6,721,1062,2026-12-28T10:02:00.010Z,https://p2pie.com/exchangers/yesobmen
+2315,BetaTransfer,active,reliable,80,99.4,721,22,2026-12-28T10:02:00.010Z,https://p2pie.com/exchangers/betatransfer-org
+942,CoinStart,active,reliable,85,99.4,721,2183,2026-12-28T10:02:00.010Z,https://p2pie.com/exchangers/coin-start
+2104,Colibripay-PW,active,unknown,30,99.4,721,314,2026-12-28T10:02:00.010Z,https://p2pie.com/exchangers/colibripay-pw
+1201,Cosmo Changer,active,reliable,80,99.4,721,4640,2026-12-28T10:02:00.010Z,https://p2pie.com/exchangers/cosmo-changer
+1383,IchangeOne,active,reliable,75,99.4,721,42,2026-12-28T10:02:00.010Z,https://p2pie.com/exchangers/ichange
+1564,KZ-007,active,reliable,80,99.4,721,9881,2026-12-28T10:02:00.010Z,https://p2pie.com/exchangers/kz-007
+1635,UmaPay,suspended,reliable,75,99.4,721,514,2026-12-28T10:02:00.010Z,https://p2pie.com/exchangers/uma-pay
+1330,CashOut,active,unknown,35,99.3,721,71,2026-12-28T10:02:00.010Z,https://p2pie.com/exchangers/cashout
+1368,Cripta,active,verified,45,99.3,721,970,2026-12-28T10:02:00.010Z,https://p2pie.com/exchangers/cripta
+1006,Echange,active,reliable,79,99.3,721,20,2026-12-28T10:02:00.010Z,https://p2pie.com/exchangers/echange
+1597,ExWhite,active,reliable,80,99.3,721,957,2026-12-28T10:02:00.010Z,https://p2pie.com/exchangers/ex-white
+1580,More-EX,active,reliable,75,99.3,721,1771,2026-12-28T10:02:00.010Z,https://p2pie.com/exchangers/more-ex
+1353,OB-Men,active,reliable,100,99.3,448,11,2026-12-28T10:02:00.010Z,https://p2pie.com/exchangers/ob-men
+1116,Tochka Obmena,active,unknown,15,99.3,453,124,2026-12-28T10:02:00.010Z,https://p2pie.com/exchangers/tochka-obmena
+908,365Cash,active,reliable,80,99.2,721,997,2026-12-28T10:02:00.010Z,https://p2pie.com/exchangers/365-cash
+1464,Appbit,active,reliable,75,99.2,721,12654,2026-12-28T10:02:00.010Z,https://p2pie.com/exchangers/appbit
+1433,Atchange,active,verified,67,99.2,721,22,2026-12-28T10:02:00.010Z,https://p2pie.com/exchangers/atchange
+1653,Bit-Flaming,active,verified,69,99.2,721,7899,2026-12-28T10:02:00.010Z,https://p2pie.com/exchangers/bit-flaming
+1575,CryptoGin,active,reliable,78,99.2,721,7049,2026-12-28T10:02:00.010Z,https://p2pie.com/exchangers/crypto-gin
+2113,Cryptomat-CC,active,unknown,25,99.2,384,1012,2026-12-28T10:02:00.010Z,https://p2pie.com/exchangers/cryptomat-cc
+2030,LovanPay,active,reliable,80,99.2,721,4101,2026-12-28T10:02:00.010Z,https://p2pie.com/exchangers/lovanpay
+2016,MultiVal,active,reliable,75,99.2,721,13051,2026-12-28T10:02:00.010Z,https://p2pie.com/exchangers/multival
+2176,NameToken,active,reliable,71,99.2,721,51,2026-12-28T10:02:00.010Z,https://p2pie.com/exchangers/nametoken-pro
+1319,ObmenoFF,active,reliable,85,99.2,721,9054,2026-12-28T10:02:00.010Z,https://p2pie.com/exchangers/obmenoff
+1119,Receive Money,active,reliable,80,99.2,721,4981,2026-12-28T10:02:00.010Z,https://p2pie.com/exchangers/receive-money
+2200,Safexchange,active,verified,66,99.2,721,437,2026-12-28T10:02:00.010Z,https://p2pie.com/exchangers/safexchange-pro
+2239,Yzex,active,verified,62,99.2,721,33,2026-12-28T10:02:00.010Z,https://p2pie.com/exchangers/yzex-co
+886,Биток777,active,reliable,85,99.2,721,23248,2026-12-28T10:02:00.010Z,https://p2pie.com/exchangers/bitok-777
+2094,BossExchange,active,reliable,72,99,721,316,2026-12-28T10:02:00.010Z,https://p2pie.com/exchangers/bossexchange-pro
+2109,Cryptogene,active,verified,65,99,721,155,2026-12-28T10:02:00.010Z,https://p2pie.com/exchangers/cryptogene-pro
+1370,Cryptokacca,active,verified,51,99,721,8,2026-12-28T10:02:00.010Z,https://p2pie.com/exchangers/cryptokacca
+2112,Cryptokzn,active,verified,59,99,721,95,2026-12-28T10:02:00.010Z,https://p2pie.com/exchangers/cryptokzn-ru
+1004,CoinPayMaster,active,reliable,85,98.9,721,4612,2026-12-28T10:02:00.010Z,https://p2pie.com/exchangers/coin-pay-master
+2194,RBank,active,verified,49,98.9,721,1051,2026-12-28T10:02:00.010Z,https://p2pie.com/exchangers/rbankexchange-io
+1001,Vip-Obmen,active,unknown,15,98.9,453,101,2026-12-28T10:02:00.010Z,https://p2pie.com/exchangers/vip-obmen
+1225,Coin-Bank,active,reliable,85,98.8,721,290,2026-12-28T10:02:00.010Z,https://p2pie.com/exchangers/coin-bank
+1423,Ecash,active,reliable,78,98.8,721,4913,2026-12-28T10:02:00.010Z,https://p2pie.com/exchangers/ecash
+1381,GrumBot,active,reliable,85,98.8,721,3637,2026-12-28T10:02:00.010Z,https://p2pie.com/exchangers/grumbot
+1430,Mitninskii,active,verified,47,98.8,721,80,2026-12-28T10:02:00.010Z,https://p2pie.com/exchangers/mitninskii
+1544,Nova Change,active,verified,57,98.7,448,52,2026-12-28T10:02:00.010Z,https://p2pie.com/exchangers/nova-change
+1621,Pkr-2dollar,active,unknown,15,98.7,448,142,2026-12-28T10:02:00.010Z,https://p2pie.com/exchangers/pkr-2dollar
+980,7Money,active,reliable,85,98.6,721,107,2026-12-28T10:02:00.010Z,https://p2pie.com/exchangers/7money
+947,HASchange,active,reliable,85,98.6,721,325,2026-12-28T10:02:00.010Z,https://p2pie.com/exchangers/haschange
+2052,Swex,active,verified,59,98.6,721,380,2026-12-28T10:02:00.010Z,https://p2pie.com/exchangers/swex
+1163,WikiPays,active,verified,52,98.6,721,336,2026-12-28T10:02:00.010Z,https://p2pie.com/exchangers/wiki-pays
+1504,First-Btc,active,reliable,75,98.5,721,20889,2026-12-28T10:02:00.010Z,https://p2pie.com/exchangers/first-btc
+1478,Kingsexchange,active,reliable,75,98.5,721,3446,2026-12-28T10:02:00.010Z,https://p2pie.com/exchangers/kingsexchange
+1292,Westchange,active,reliable,85,98.5,721,78,2026-12-28T10:02:00.010Z,https://p2pie.com/exchangers/westchange
+1339,Cryptobar,active,reliable,100,98.3,721,207,2026-12-28T10:02:00.010Z,https://p2pie.com/exchangers/cryptobar
+1699,EasyBit,active,reliable,74,98.3,721,1778,2026-12-28T10:02:00.010Z,https://p2pie.com/exchangers/easy-bit
+2296,Kms-Exchange,active,reliable,82,98.3,408,196,2026-12-28T10:02:00.010Z,https://p2pie.com/exchangers/kms-exchange-com
+1394,SpbWMCasher,active,unknown,40,98.3,721,10204,2026-12-28T10:02:00.010Z,https://p2pie.com/exchangers/spb-wm-casher
+1288,WmMoney,active,reliable,80,98.3,721,9864,2026-12-28T10:02:00.010Z,https://p2pie.com/exchangers/wm-money
+2234,XMoney,active,reliable,80,98.3,721,145,2026-12-28T10:02:00.010Z,https://p2pie.com/exchangers/xmoney-su
+2344,Bitkov.net,suspended,unknown,23,98.2,721,41,2026-12-27T21:02:00.001Z,https://p2pie.com/exchangers/bitkov
+1469,KupitMan,active,reliable,75,98.2,721,1829,2026-12-28T10:02:00.010Z,https://p2pie.com/exchangers/kupitman
+1406,Paynote,suspended,reliable,73,98.2,721,393,2026-12-28T10:02:00.010Z,https://p2pie.com/exchangers/paynote
+1156,Wmsim,active,verified,50,98.2,453,443,2026-12-28T10:02:00.010Z,https://p2pie.com/exchangers/wmsim
+892,Best Obmen,active,reliable,75,98.1,721,16374,2026-12-28T10:02:00.010Z,https://p2pie.com/exchangers/best-obmen
+1565,CoinFusion,suspended,reliable,79,98.1,721,191,2026-12-28T09:02:00.004Z,https://p2pie.com/exchangers/coinfusion
+1595,Exdex,active,verified,64,98.1,721,532,2026-12-28T10:02:00.010Z,https://p2pie.com/exchangers/exdex
+2399,OnixCash,active,verified,55,98.1,157,19089,2026-12-28T10:02:00.010Z,https://p2pie.com/exchangers/onixcash
+1501,WX-Money,active,reliable,80,98.1,721,7851,2026-12-28T10:02:00.010Z,https://p2pie.com/exchangers/wx-money
+1400,CoinTok,suspended,verified,60,97.9,721,930,2026-12-28T10:02:00.010Z,https://p2pie.com/exchangers/cointok
+2114,Cryptomonitor,active,verified,60,97.9,721,2293,2026-12-28T10:02:00.010Z,https://p2pie.com/exchangers/cryptomonitor-info
+1454,Epichange,active,reliable,71,97.9,721,642,2026-12-28T10:02:00.010Z,https://p2pie.com/exchangers/epichange
+927,GeeExchange,active,reliable,80,97.9,721,3932,2026-12-28T10:02:00.010Z,https://p2pie.com/exchangers/gee-exchange
+1413,24-Bitbank,active,reliable,85,97.8,721,690,2026-12-28T10:02:00.010Z,https://p2pie.com/exchangers/24-bitbank
+1362,BitCash,active,reliable,74,97.6,721,483,2026-12-28T10:02:00.010Z,https://p2pie.com/exchangers/bitcash
+1129,Transfer-24,suspended,reliable,85,97.6,721,2778,2026-12-28T10:02:00.010Z,https://p2pie.com/exchangers/transfer-24
+2131,Exchanger Exchange,active,verified,48,97.5,721,337,2026-12-28T10:02:00.010Z,https://p2pie.com/exchangers/exchanger-exchange
+1660,Market Coin,active,reliable,80,97.5,721,712,2026-12-28T10:02:00.010Z,https://p2pie.com/exchangers/market-coin
+2312,Revbit-Net,active,verified,62,97.5,721,2618,2026-12-28T10:02:00.010Z,https://p2pie.com/exchangers/revbit-net
+2307,Exchange Express,active,reliable,80,97.4,721,4074,2026-12-28T10:02:00.010Z,https://p2pie.com/exchangers/exchange-express
+1493,Exchanging-App,active,unknown,25,97.3,448,70,2026-12-28T10:02:00.010Z,https://p2pie.com/exchangers/exchanging-app
+2259,AltSwap,active,verified,69,97.1,721,1288,2026-12-28T10:02:00.010Z,https://p2pie.com/exchangers/altswap-cc
+2348,AlwaysChange24,active,unknown,40,97.1,721,1417,2026-12-28T10:02:00.010Z,https://p2pie.com/exchangers/alwayschange24
+2322,NixExchange,active,reliable,75,97.1,721,116,2026-12-28T10:02:00.010Z,https://p2pie.com/exchangers/ne1-nixexchange-net
+2197,Rfl-Exchange,active,unknown,15,97.1,721,811,2026-12-28T10:02:00.010Z,https://p2pie.com/exchangers/rfl-exchange
+2111,Cryptojet,active,reliable,71,96.9,721,137,2026-12-28T10:02:00.010Z,https://p2pie.com/exchangers/cryptojet-one
+2313,Thegrail Exchange,active,verified,52,96.8,721,2142,2026-12-28T10:02:00.010Z,https://p2pie.com/exchangers/thegrail-exchange
+2072,100Coins,suspended,verified,65,96.7,721,200,2026-12-28T10:02:00.010Z,https://p2pie.com/exchangers/100coins-io
+1159,Kassa,active,unknown,10,96.7,721,2311,2026-12-28T10:02:00.010Z,https://p2pie.com/exchangers/kassa
+2202,Sapsanex-CC,active,verified,48,96.7,721,512,2026-12-28T10:02:00.010Z,https://p2pie.com/exchangers/sapsanex-cc
+1351,Tyt,active,unknown,30,96.7,448,205,2026-12-28T10:02:00.010Z,https://p2pie.com/exchangers/tyt
+865,100btc Kiev,active,verified,69,96.5,453,200,2026-12-28T10:02:00.010Z,https://p2pie.com/exchangers/100btc-kiev
+2075,Alfin,active,unknown,40,96.5,721,108,2026-12-28T10:02:00.010Z,https://p2pie.com/exchangers/alfin-pro
+2118,Daeo-Pro,active,reliable,82,96.4,721,187,2026-12-28T10:02:00.010Z,https://p2pie.com/exchangers/daeo-pro
+2144,GetBit,active,reliable,77,96.4,721,638,2026-12-28T10:02:00.010Z,https://p2pie.com/exchangers/getbit-exchange
+2155,KeysTop,active,verified,66,96.4,721,2271,2026-12-28T10:02:00.010Z,https://p2pie.com/exchangers/keys-top
+1596,1Million,active,reliable,81,96.3,721,65,2026-12-28T10:02:00.010Z,https://p2pie.com/exchangers/1million
+921,YoChange,active,reliable,85,96.3,721,2061,2026-12-28T10:02:00.010Z,https://p2pie.com/exchangers/yo-change
+2309,Wirebit-Net,active,verified,67,96.1,721,17,2026-12-28T10:02:00.010Z,https://p2pie.com/exchangers/wirebit-net
+1453,Cryptolavka,active,reliable,81,95.8,721,1215,2026-12-28T10:02:00.010Z,https://p2pie.com/exchangers/cryptolavka
+2351,21century,active,unknown,29,95.7,721,375,2026-12-28T10:02:00.010Z,https://p2pie.com/exchangers/21century
+2195,Redmoonex,active,unknown,27,95.7,721,212,2026-12-28T10:02:00.010Z,https://p2pie.com/exchangers/redmoonex-com
+1495,Btc-2pay,active,reliable,85,95.6,721,9485,2026-12-28T10:02:00.010Z,https://p2pie.com/exchangers/btc-2pay
+1187,CoinShop24,active,reliable,100,95.6,721,2259,2026-12-28T10:02:00.010Z,https://p2pie.com/exchangers/coinshop24
+1581,Kursov24,active,reliable,80,95.6,721,1766,2026-12-28T10:02:00.010Z,https://p2pie.com/exchangers/kursov-24
+2270,MirExchange24,active,verified,64,95.6,721,26,2026-12-28T10:02:00.010Z,https://p2pie.com/exchangers/mirexchange24-io
+2277,BitPayes,suspended,caution,45,95.4,721,75,2026-12-28T10:02:00.010Z,https://p2pie.com/exchangers/bitpayes-org
+2154,In-Out,active,verified,52,95.4,721,536,2026-12-28T10:02:00.010Z,https://p2pie.com/exchangers/inout-exchange-com
+1632,Bit-Kit,active,verified,68,95.1,721,4046,2026-12-28T10:02:00.010Z,https://p2pie.com/exchangers/bit-kit
+2273,Finansovich Exchange,suspended,unknown,41,95,721,360,2026-12-28T10:02:00.010Z,https://p2pie.com/exchangers/finansovich-exchange-com
+2199,RunToRam,active,reliable,82,95,721,590,2026-12-28T10:02:00.010Z,https://p2pie.com/exchangers/runtoram-com
+2209,Sphera-Exchange,suspended,unknown,20,95,721,649,2026-12-28T10:02:00.010Z,https://p2pie.com/exchangers/sphera-exchange-com
+2137,Fehupay-Com,active,unknown,30,94.9,408,102,2026-12-28T10:02:00.010Z,https://p2pie.com/exchangers/fehupay-com
+2158,Kriptomenyalka-Com,active,unknown,10,94.9,721,1756,2026-12-28T10:02:00.010Z,https://p2pie.com/exchangers/kriptomenyalka-com
+1432,Digichanger,active,reliable,77,94.6,721,482,2026-12-28T10:02:00.010Z,https://p2pie.com/exchangers/digichanger
+1280,EezyCash,active,reliable,85,94.6,721,2400,2026-12-28T10:02:00.010Z,https://p2pie.com/exchangers/eezycash
+1535,Сатоши,active,reliable,75,94.2,721,18309,2026-12-28T10:02:00.010Z,https://p2pie.com/exchangers/satoshi
+1427,MoneyPort,active,unknown,33,93.8,721,270,2026-12-28T10:02:00.010Z,https://p2pie.com/exchangers/moneyport
+1557,Moon Light,active,verified,67,93.8,721,3123,2026-12-28T10:02:00.010Z,https://p2pie.com/exchangers/moon-light
+2248,Spaceswap-CC,active,verified,45,93.8,721,1179,2026-12-28T10:02:00.010Z,https://p2pie.com/exchangers/spaceswap-cc
+1590,Crystal-Trade,active,verified,65,92.8,721,4211,2026-12-28T09:02:00.004Z,https://p2pie.com/exchangers/crystal-trade
+2133,Exswaping,active,verified,54,92.6,721,1949,2026-12-28T10:02:00.010Z,https://p2pie.com/exchangers/exswaping-com
+1434,FloatChange,suspended,reliable,71,92.2,721,1678,2026-12-28T09:02:00.004Z,https://p2pie.com/exchangers/floatchange
+1153,Platov,active,reliable,85,91.8,721,2596,2026-12-28T10:02:00.010Z,https://p2pie.com/exchangers/platov
+2179,Nolimit,suspended,verified,58,91.4,721,6,2026-12-27T06:02:00.002Z,https://p2pie.com/exchangers/nolimit-cc
+2211,Swapbit,active,unknown,14,91,721,247,2026-12-28T10:02:00.010Z,https://p2pie.com/exchangers/swapbit-pro
+1703,Change Project,active,reliable,70,90.4,721,3248,2026-12-28T10:02:00.010Z,https://p2pie.com/exchangers/change-project
+1555,iziBTC,active,reliable,85,90.3,721,5224,2026-12-28T10:02:00.010Z,https://p2pie.com/exchangers/izi-btc
+1419,Зеленая Свеча,active,unknown,40,89.9,721,48,2026-12-28T10:02:00.010Z,https://p2pie.com/exchangers/green-obmenka
+1401,CoolCoin,active,reliable,85,89.6,721,4179,2026-12-28T10:02:00.010Z,https://p2pie.com/exchangers/coolcoin
+1623,ExchangeMafia,active,unknown,33,89.6,721,281,2026-12-28T10:02:00.010Z,https://p2pie.com/exchangers/exchange-mafia
+2335,Drakkar Exchange,suspended,verified,52,89.3,721,1859,2026-12-26T00:02:00.023Z,https://p2pie.com/exchangers/drakkar-exchange
+2140,FpsMoscow,active,verified,60,89.3,721,43,2026-12-28T10:02:00.010Z,https://p2pie.com/exchangers/fps-moscow
+1613,Payex-24,active,reliable,79,89.2,721,6871,2026-12-28T10:02:00.010Z,https://p2pie.com/exchangers/payex-24
+1366,Cash-Bit,active,reliable,80,89,721,3351,2026-12-28T10:02:00.010Z,https://p2pie.com/exchangers/cash-bit
+1200,CoinsBlack,active,reliable,80,88.3,721,20244,2026-12-28T10:02:00.010Z,https://p2pie.com/exchangers/coinsblack
+1302,GramBit,active,reliable,80,88.3,721,3839,2026-12-28T10:02:00.010Z,https://p2pie.com/exchangers/grambit
+1203,Ферма,active,reliable,85,88.2,721,3370,2026-12-28T10:02:00.010Z,https://p2pie.com/exchangers/ferma
+1672,CryptoPolis,active,reliable,85,87.8,721,1947,2026-12-28T10:02:00.010Z,https://p2pie.com/exchangers/crypto-polis
+987,Bro-Exchange,active,reliable,80,87.5,721,866,2026-12-28T10:02:00.010Z,https://p2pie.com/exchangers/bro-exchange
+1361,Atpayz,suspended,reliable,72,87.4,721,186,2026-12-25T21:02:00.009Z,https://p2pie.com/exchangers/atpayz
+2182,One-Bro,suspended,unknown,37,87.2,721,1835,2026-12-28T06:02:00.011Z,https://p2pie.com/exchangers/one-bro-org
+2059,Razmen,active,reliable,73,87,721,601,2026-12-28T10:02:00.010Z,https://p2pie.com/exchangers/razmen
+2256,BullsChange,active,verified,66,86.3,721,842,2026-12-28T10:02:00.010Z,https://p2pie.com/exchangers/bullschange-com
+1407,Yaobmen,suspended,reliable,80,86.3,721,1102,2026-12-28T10:02:00.010Z,https://p2pie.com/exchangers/yaobmen
+2217,TimeSale,active,reliable,70,86.1,721,26,2026-12-28T10:02:00.010Z,https://p2pie.com/exchangers/timesale-top
+1176,Crybex,active,reliable,90,85.4,721,2137,2026-12-28T10:02:00.010Z,https://p2pie.com/exchangers/crybex
+1583,Obmen-One,active,reliable,78,85.3,721,166,2026-12-28T10:02:00.010Z,https://p2pie.com/exchangers/obmen-one
+2327,Waybit-PL,active,reliable,80,85.2,721,10853,2026-12-28T10:02:00.010Z,https://p2pie.com/exchangers/waybit-pl
+2398,Brothers Exchange,active,verified,48,84.4,456,992,2026-12-28T10:02:00.010Z,https://p2pie.com/exchangers/brothers
+1220,EX-Bank,active,verified,65,84.3,721,4102,2026-12-28T10:02:00.010Z,https://p2pie.com/exchangers/ex-bank
+2173,MtEx,active,verified,67,83.5,721,4411,2026-12-28T10:02:00.010Z,https://p2pie.com/exchangers/mt-exchange
+1536,Crypto Trans,active,reliable,74,83.1,721,2915,2026-12-28T10:02:00.010Z,https://p2pie.com/exchangers/crypto-trans
+1607,Mario,suspended,verified,52,81.6,721,34,2026-12-27T16:02:00.001Z,https://p2pie.com/exchangers/mario
+1451,Fury-Exchange,suspended,unknown,42,81.1,721,4043,2026-12-25T22:02:00.001Z,https://p2pie.com/exchangers/fury-exchange
+2078,AzimutExchange,active,unknown,31,80.6,721,57,2026-12-28T10:02:00.010Z,https://p2pie.com/exchangers/azimutexchange-com
+1369,Crypik,active,unknown,40,79.6,721,4405,2026-12-28T10:02:00.010Z,https://p2pie.com/exchangers/crypik
+2228,WMBlr,active,reliable,75,78.5,721,2008,2026-12-28T10:02:00.010Z,https://p2pie.com/exchangers/wmblr-ru
+2205,Sellbuycoin-IO,active,unknown,10,74.8,721,5596,2026-12-28T10:02:00.010Z,https://p2pie.com/exchangers/sellbuycoin-io
+855,N-Change,suspended,unknown,35,70,721,6,2026-12-26T08:02:00.014Z,https://p2pie.com/exchangers/n-change
+2116,CryptoWolves,active,verified,56,68.1,721,81,2026-12-28T10:02:00.010Z,https://p2pie.com/exchangers/cryptowolves-io
+2258,Bigchange,suspended,unknown,39,67.7,721,53,2026-12-27T21:02:00.001Z,https://p2pie.com/exchangers/bigchange-pro
+2266,Prime-Exchange,active,reliable,74,63.9,721,75,2026-12-28T10:02:00.010Z,https://p2pie.com/exchangers/prime-exchange-io
+2079,Banan,suspended,unknown,9,63.8,721,278,2026-12-27T23:02:00.000Z,https://p2pie.com/exchangers/banan-cc
+2287,Groza-IO,active,unknown,10,63.7,721,460,2026-12-28T10:02:00.010Z,https://p2pie.com/exchangers/groza-io
+2291,Plannex-Org,active,unknown,33,60.4,720,69,2026-12-28T09:02:00.004Z,https://p2pie.com/exchangers/plannex-org
+2180,NotonlyExchange,suspended,unknown,27,60.2,721,10,2026-12-27T21:02:00.001Z,https://p2pie.com/exchangers/notonlyexchange-com
+2042,SafuExchange,active,verified,56,57.3,721,681,2026-12-28T10:02:00.010Z,https://p2pie.com/exchangers/safuexchange
+2267,Cooperation,active,verified,62,57,721,225,2026-12-28T10:02:00.010Z,https://p2pie.com/exchangers/cooperation-click
+2073,24Exchange,active,verified,47,56.4,721,459,2026-12-28T10:02:00.010Z,https://p2pie.com/exchangers/24-exchange
+1281,Coco-Pay,suspended,unknown,30,56,721,160,2026-12-28T02:02:00.004Z,https://p2pie.com/exchangers/coco-pay
+2295,Novobitex-Com,active,unknown,10,54.8,721,58,2026-12-28T10:02:00.010Z,https://p2pie.com/exchangers/novobitex-com
+2249,Buy-Now,active,unknown,38,53.5,721,461,2026-12-28T10:02:00.010Z,https://p2pie.com/exchangers/buy-now-pro
+1458,Strela,active,reliable,77,52.6,721,79,2026-12-28T10:02:00.010Z,https://p2pie.com/exchangers/strl-x-chng
+2274,YodaObmen,active,unknown,25,50.2,721,37,2026-12-28T10:02:00.010Z,https://p2pie.com/exchangers/yodaobmen-com
+1461,Bitwisex,active,reliable,70,47.9,721,80,2026-12-28T10:02:00.010Z,https://p2pie.com/exchangers/bitwisex
+1578,Best Kurs,active,reliable,80,46.9,721,110,2026-12-28T10:02:00.010Z,https://p2pie.com/exchangers/best-kurs-24
+2127,Elvira Exchange,suspended,unknown,43,43.8,721,221,2026-12-28T10:02:00.010Z,https://p2pie.com/exchangers/elvira-exchange
+1448,16Тонн,suspended,unknown,18,43.3,721,72,2026-12-27T20:02:00.011Z,https://p2pie.com/exchangers/16-tonn
+1652,Good-Boy,suspended,verified,54,43,721,29,2026-12-27T10:02:00.012Z,https://p2pie.com/exchangers/good-boy-swap
+1390,Obama,suspended,unknown,21,42.4,721,97,2026-12-27T16:02:00.001Z,https://p2pie.com/exchangers/obama
+1274,Best Wallet,suspended,verified,54,41.1,721,17,2026-12-26T07:02:00.002Z,https://p2pie.com/exchangers/best-wallet
+1606,Cash-Box,active,reliable,80,40.5,721,148,2026-12-28T10:02:00.010Z,https://p2pie.com/exchangers/cash-box
+2326,GO-GO,active,verified,68,39.7,721,2103,2026-12-28T10:02:00.010Z,https://p2pie.com/exchangers/go-go-exchange
+2142,GambitExchange,suspended,unknown,19,39.3,721,65,2026-12-26T22:02:00.003Z,https://p2pie.com/exchangers/gambitexchange-com
+1336,Шахта,suspended,reliable,75,39.1,721,297,2026-12-26T21:02:00.002Z,https://p2pie.com/exchangers/mine
+2349,GoodExchange,active,verified,61,37.6,721,462,2026-12-28T10:02:00.010Z,https://p2pie.com/exchangers/goodexchange
+2152,IKS Exchange,active,unknown,25,37.4,721,2,2026-12-28T10:02:00.010Z,https://p2pie.com/exchangers/iks-exchange
+2337,BitcoinShark,active,verified,60,35.6,721,11,2026-12-28T10:02:00.010Z,https://p2pie.com/exchangers/bitcoinshark-exchange
+2201,Samurai,suspended,unknown,0,30.7,721,81,2026-12-27T22:02:00.001Z,https://p2pie.com/exchangers/samuraiexchange-com
+2187,PonyBit,suspended,verified,57,28.8,721,18,2026-12-28T10:02:00.010Z,https://p2pie.com/exchangers/ponybit-ru
+988,Big-Changer,active,unknown,20,23,453,2,2026-12-28T10:02:00.010Z,https://p2pie.com/exchangers/big-changer
+1415,24Obmin,suspended,unknown,25,22.1,721,21,2026-12-25T17:02:00.007Z,https://p2pie.com/exchangers/24-obmin
+1506,Pay-Exchanger,suspended,unknown,5,19,448,7,2026-12-28T05:02:00.001Z,https://p2pie.com/exchangers/pay-exchanger
+2264,Almazex-Com,active,unknown,10,18.2,721,32,2026-12-28T10:02:00.010Z,https://p2pie.com/exchangers/almazex-com
+1357,Pocketbank,suspended,reliable,70,16.2,721,74,2026-12-28T10:02:00.010Z,https://p2pie.com/exchangers/pocketbank
+1620,1Tab,suspended,unknown,20,14,721,7,2026-12-27T08:02:00.001Z,https://p2pie.com/exchangers/1tab
+1050,BitHunter,suspended,unknown,30,11.9,721,0,2026-12-27T06:02:00.002Z,https://p2pie.com/exchangers/bit-hunter
 1447,24-Expay,suspended,unknown,0,10.7,721,4,2026-12-26T08:02:00.014Z,https://p2pie.com/exchangers/24-expay
-2092,Bloom,suspended,unknown,13,7.6,721,4,2026-12-24T14:02:00.001Z,https://p2pie.com/exchangers/bloom-exchange
+2092,Bloom,suspended,unknown,13,4.3,721,2,2026-12-24T14:02:00.001Z,https://p2pie.com/exchangers/bloom-exchange
 2203,SberBit,suspended,unknown,25,4.2,721,0,2026-12-24T20:02:00.004Z,https://p2pie.com/exchangers/sberbit-vip
-1317,Unicash,suspended,reliable,70,3.1,721,0,2026-12-27T06:02:00.002Z,https://p2pie.com/exchangers/unicash
-1367,Сash2pay,suspended,unknown,33,2.9,721,0,2026-12-27T06:02:00.002Z,https://p2pie.com/exchangers/cash-2pay
+1367,Сash2pay,suspended,unknown,33,3.3,721,0,2026-12-28T07:02:00.001Z,https://p2pie.com/exchangers/cash-2pay
+1317,Unicash,suspended,reliable,70,3.2,721,0,2026-12-27T15:02:00.002Z,https://p2pie.com/exchangers/unicash
+1563,ChBy,suspended,unknown,30,2.9,721,0,2026-12-28T09:02:00.004Z,https://p2pie.com/exchangers/ch-by
 2339,ComCash,suspended,unknown,30,2.8,721,0,2026-12-26T17:02:00.064Z,https://p2pie.com/exchangers/comcash
-1377,ExpoChange,suspended,unknown,30,2.8,721,0,2026-12-26T14:02:00.001Z,https://p2pie.com/exchangers/expochange
 1380,Favorite Exchanger,suspended,unknown,25,2.8,721,0,2026-12-26T01:02:00.010Z,https://p2pie.com/exchangers/favorite-exchanger
 2232,XeBit,suspended,unknown,25,2.8,721,0,2026-12-20T09:02:00.005Z,https://p2pie.com/exchangers/xebit-me
-1563,ChBy,suspended,unknown,30,2.6,721,0,2026-12-27T05:02:00.008Z,https://p2pie.com/exchangers/ch-by
-1633,Free Change,suspended,verified,64,2.6,721,16,2026-12-22T11:02:00.004Z,https://p2pie.com/exchangers/free-change
-2221,Tranza,suspended,unknown,13,2.6,721,0,2026-12-26T14:02:00.001Z,https://p2pie.com/exchangers/tranza-cc
+1377,ExpoChange,suspended,unknown,30,2.6,721,0,2026-12-26T14:02:00.001Z,https://p2pie.com/exchangers/expochange
 2325,Crypto007-Net,suspended,verified,53,2.5,721,0,2026-12-25T02:02:00.001Z,https://p2pie.com/exchangers/crypto007-net
-2340,Roboex,suspended,unknown,10,2.5,721,0,2026-12-26T16:02:00.002Z,https://p2pie.com/exchangers/roboex
-945,BtcPro24,suspended,verified,54,2.4,721,0,2026-12-22T03:02:00.002Z,https://p2pie.com/exchangers/btc-pro-24
-2341,ipay24,suspended,unknown,0,2.4,721,0,2026-12-27T04:02:00.009Z,https://p2pie.com/exchangers/ipay24
+2221,Tranza,suspended,unknown,13,2.5,721,0,2026-12-26T14:02:00.001Z,https://p2pie.com/exchangers/tranza-cc
+945,BtcPro24,suspended,verified,54,2.4,721,0,2026-12-28T05:02:00.001Z,https://p2pie.com/exchangers/btc-pro-24
+956,Exchanger1,suspended,verified,57,2.4,721,0,2026-12-28T03:02:00.009Z,https://p2pie.com/exchangers/exchanger-one
+2341,ipay24,suspended,unknown,0,2.4,721,0,2026-12-27T17:02:00.012Z,https://p2pie.com/exchangers/ipay24
+2340,Roboex,suspended,unknown,10,2.4,721,0,2026-12-28T09:02:00.004Z,https://p2pie.com/exchangers/roboex
 1529,24PayBank,suspended,verified,65,2.2,721,0,2026-12-26T14:02:00.001Z,https://p2pie.com/exchangers/24-pay-bank
-2324,Btcchange24-Com,suspended,verified,65,2.2,721,0,2026-12-24T09:02:00.004Z,https://p2pie.com/exchangers/btcchange24-com
-2345,Captain Morgan,suspended,unknown,0,2.2,721,0,2026-12-26T02:02:00.003Z,https://p2pie.com/exchangers/captainmorgan
-956,Exchanger1,suspended,verified,57,2.2,721,0,2026-12-27T04:02:00.009Z,https://p2pie.com/exchangers/exchanger-one
+2324,Btcchange24-Com,suspended,verified,65,2.2,721,0,2026-12-28T10:02:00.010Z,https://p2pie.com/exchangers/btcchange24-com
+2186,PinPin,suspended,unknown,11,2.2,721,0,2026-12-28T05:02:00.001Z,https://p2pie.com/exchangers/pinpin-exchange
+1663,Монеткин,suspended,verified,61,2.2,721,0,2026-12-28T02:02:00.004Z,https://p2pie.com/exchangers/monetkins
 1392,Обменко,suspended,reliable,70,2.2,721,0,2026-12-27T02:02:00.002Z,https://p2pie.com/exchangers/obmenko
 2013,Changee,suspended,verified,60,2.1,721,0,2026-12-25T18:02:00.008Z,https://p2pie.com/exchangers/changee
-2165,Loderunner,suspended,verified,52,2.1,721,0,2026-12-21T13:02:00.003Z,https://p2pie.com/exchangers/loderunner-exchange
-2186,PinPin,suspended,unknown,11,2.1,721,0,2026-12-20T05:02:00.007Z,https://p2pie.com/exchangers/pinpin-exchange
-1295,RealExchange,suspended,unknown,25,2.1,721,0,2026-12-25T10:02:00.017Z,https://p2pie.com/exchangers/real-exchange
-2252,Питупи,suspended,unknown,12,2.1,721,0,2026-12-26T20:02:00.001Z,https://p2pie.com/exchangers/exchange-mediap2p-pro
+1593,Expa24,suspended,unknown,29,2.1,721,0,2026-12-28T05:02:00.001Z,https://p2pie.com/exchangers/expa-24
+1145,1-Online,suspended,reliable,70,1.9,721,0,2026-12-27T15:02:00.002Z,https://p2pie.com/exchangers/1-online
+1438,AltinBit,suspended,unknown,20,1.9,721,0,2026-12-27T20:02:00.011Z,https://p2pie.com/exchangers/altinbit
 2088,Bitport,suspended,unknown,11,1.9,721,0,2026-12-23T19:02:00.005Z,https://p2pie.com/exchangers/bitport-pro
-1365,BTCE-Obmen,suspended,verified,66,1.9,721,0,2026-12-25T02:02:00.001Z,https://p2pie.com/exchangers/btce-obmen
-2219,TokenShuffle,suspended,unknown,15,1.9,721,0,2026-12-26T14:02:00.001Z,https://p2pie.com/exchangers/tokenshuffle-com
-2310,Xgram-IO,suspended,verified,54,1.9,721,0,2026-12-26T15:02:00.001Z,https://p2pie.com/exchangers/xgram-io
-1663,Монеткин,suspended,verified,61,1.9,721,0,2026-12-27T05:02:00.008Z,https://p2pie.com/exchangers/monetkins
-1145,1-Online,suspended,reliable,70,1.8,721,0,2026-12-26T04:02:00.001Z,https://p2pie.com/exchangers/1-online
-1221,AbcObmen,suspended,verified,65,1.8,721,0,2026-12-22T09:02:00.004Z,https://p2pie.com/exchangers/abc-obmen
-1438,AltinBit,suspended,unknown,20,1.8,721,0,2026-12-27T00:02:00.002Z,https://p2pie.com/exchangers/altinbit
+1365,BTCE-Obmen,suspended,verified,66,1.9,721,0,2026-12-28T02:02:00.004Z,https://p2pie.com/exchangers/btce-obmen
+2345,Captain Morgan,suspended,unknown,0,1.9,721,0,2026-12-26T02:02:00.003Z,https://p2pie.com/exchangers/captainmorgan
+989,Obmenka24,suspended,unknown,25,1.9,721,0,2026-12-27T22:02:00.001Z,https://p2pie.com/exchangers/obmenka-24
+1295,RealExchange,suspended,unknown,25,1.9,721,0,2026-12-25T10:02:00.017Z,https://p2pie.com/exchangers/real-exchange
+2219,TokenShuffle,suspended,unknown,15,1.9,721,0,2026-12-28T08:02:00.012Z,https://p2pie.com/exchangers/tokenshuffle-com
+2310,Xgram-IO,suspended,verified,54,1.9,721,0,2026-12-28T07:02:00.001Z,https://p2pie.com/exchangers/xgram-io
+2252,Питупи,suspended,unknown,12,1.9,721,0,2026-12-26T20:02:00.001Z,https://p2pie.com/exchangers/exchange-mediap2p-pro
 2098,Cash2Cash,suspended,unknown,15,1.8,721,0,2026-12-21T13:02:00.003Z,https://p2pie.com/exchangers/cash2cash-me
-1403,CryptoSell,suspended,verified,65,1.8,721,0,2026-12-24T03:02:00.001Z,https://p2pie.com/exchangers/cryptosell
-1593,Expa24,suspended,unknown,29,1.8,721,0,2026-12-27T06:02:00.002Z,https://p2pie.com/exchangers/expa-24
-2156,Khushex,suspended,unknown,44,1.8,721,0,2026-12-27T06:02:00.002Z,https://p2pie.com/exchangers/khushex-pro
-989,Obmenka24,suspended,unknown,25,1.8,721,0,2026-12-27T01:02:00.005Z,https://p2pie.com/exchangers/obmenka-24
-2329,Paystore-Pro,suspended,unknown,0,1.8,721,0,2026-12-27T01:02:00.005Z,https://p2pie.com/exchangers/paystore-pro
-2188,PremiumCash,suspended,unknown,10,1.8,721,0,2026-12-27T08:02:00.001Z,https://p2pie.com/exchangers/premiumcash-exchange
+1267,Coin24,suspended,verified,62,1.8,721,0,2026-12-27T12:02:00.289Z,https://p2pie.com/exchangers/coin-24
+1633,Free Change,suspended,verified,64,1.8,721,0,2026-12-22T11:02:00.004Z,https://p2pie.com/exchangers/free-change
+2156,Khushex,suspended,unknown,44,1.8,721,0,2026-12-27T19:02:00.004Z,https://p2pie.com/exchangers/khushex-pro
+2165,Loderunner,suspended,verified,52,1.8,721,0,2026-12-21T13:02:00.003Z,https://p2pie.com/exchangers/loderunner-exchange
+2329,Paystore-Pro,suspended,unknown,0,1.8,721,0,2026-12-27T15:02:00.002Z,https://p2pie.com/exchangers/paystore-pro
 2193,RavenChange,suspended,verified,45,1.8,721,0,2026-12-26T11:02:00.007Z,https://p2pie.com/exchangers/ravenchange-ru
-1267,Coin24,suspended,verified,62,1.7,721,0,2026-12-26T14:02:00.001Z,https://p2pie.com/exchangers/coin-24
-2134,Exway,suspended,verified,48,1.7,721,0,2026-12-26T06:02:00.003Z,https://p2pie.com/exchangers/exway-io
+1221,AbcObmen,suspended,verified,65,1.7,721,0,2026-12-22T09:02:00.004Z,https://p2pie.com/exchangers/abc-obmen
+1085,AlfaBit,suspended,verified,60,1.7,721,0,2026-12-28T07:02:00.001Z,https://p2pie.com/exchangers/alfabit
+1403,CryptoSell,suspended,verified,65,1.7,721,0,2026-12-24T03:02:00.001Z,https://p2pie.com/exchangers/cryptosell
 1684,Golden Gate,suspended,verified,53,1.7,721,0,2026-12-27T08:02:00.001Z,https://p2pie.com/exchangers/golden-gate
 1388,MoneyMix,suspended,unknown,30,1.7,721,0,2026-12-25T02:02:00.001Z,https://p2pie.com/exchangers/moneymix
+2188,PremiumCash,suspended,unknown,10,1.7,721,0,2026-12-27T08:02:00.001Z,https://p2pie.com/exchangers/premiumcash-exchange
 1513,ProstovCash,suspended,verified,65,1.7,721,0,2026-12-23T14:02:00.002Z,https://p2pie.com/exchangers/prostov-cash
 1263,BuyBit,suspended,unknown,33,1.5,721,0,2026-12-26T14:02:00.001Z,https://p2pie.com/exchangers/buy-bit
 1515,CoinBlinker,suspended,verified,65,1.5,721,0,2026-12-27T04:02:00.009Z,https://p2pie.com/exchangers/coin-blinker
@@ -321,17 +321,17 @@ id,name,status,trust_level,trust_score,uptime_30d_percent,checks_30d,directions_
 2284,Cross-Market,suspended,unknown,20,1.5,721,0,2026-12-26T22:02:00.003Z,https://p2pie.com/exchangers/cross-market-net
 2285,Ganesh,suspended,unknown,13,1.5,721,0,2026-12-26T15:02:00.001Z,https://p2pie.com/exchangers/ganesh-exchange
 2161,LibertyCoin,suspended,unknown,25,1.5,721,0,2026-12-27T01:02:00.005Z,https://p2pie.com/exchangers/libertycoin-pro
-1396,WorldChangeME,suspended,unknown,25,1.5,721,0,2026-12-26T22:02:00.003Z,https://p2pie.com/exchangers/worldchange
-1085,AlfaBit,suspended,verified,60,1.4,721,0,2026-12-22T11:02:00.004Z,https://p2pie.com/exchangers/alfabit
+2280,TrustWayExchange,suspended,unknown,14,1.5,721,0,2026-12-28T03:02:00.009Z,https://p2pie.com/exchangers/trustwayexchange-com
+1396,WorldChangeME,suspended,unknown,25,1.5,721,0,2026-12-28T00:02:00.006Z,https://p2pie.com/exchangers/worldchange
+2134,Exway,suspended,verified,48,1.4,721,0,2026-12-26T06:02:00.003Z,https://p2pie.com/exchangers/exway-io
 2167,Lupibit,suspended,unknown,13,1.4,721,0,2026-12-23T02:02:00.012Z,https://p2pie.com/exchangers/lupibit-kg
-1139,R-Obmen,suspended,unknown,25,1.4,721,0,2026-12-23T08:02:00.003Z,https://p2pie.com/exchangers/r-obmen
-2280,TrustWayExchange,suspended,unknown,14,1.2,721,0,2026-12-26T00:02:00.023Z,https://p2pie.com/exchangers/trustwayexchange-com
-1543,Xchange,suspended,verified,65,1.2,721,0,2026-12-24T17:02:00.004Z,https://p2pie.com/exchangers/xchange
+1139,R-Obmen,suspended,unknown,25,1.2,721,0,2026-12-23T08:02:00.003Z,https://p2pie.com/exchangers/r-obmen
 1103,001k Exchange,suspended,reliable,70,1.1,721,0,2026-12-22T06:02:00.002Z,https://p2pie.com/exchangers/001k-exchange
+1066,2rbina,suspended,reliable,70,1.1,721,0,2026-12-27T19:02:00.004Z,https://p2pie.com/exchangers/turbina
 2122,Dmoney,suspended,unknown,15,1.1,721,0,2026-12-25T14:02:00.005Z,https://p2pie.com/exchangers/dmoney-cc
-2031,MChanger,suspended,verified,65,1.1,721,0,2026-12-26T18:02:00.001Z,https://p2pie.com/exchangers/mchanger
-1582,EasySwap,suspended,verified,65,1,721,0,2026-12-25T00:02:00.001Z,https://p2pie.com/exchangers/easy-swap
-1066,2rbina,suspended,reliable,70,0.8,721,0,2026-12-13T12:02:00.005Z,https://p2pie.com/exchangers/turbina
+1543,Xchange,suspended,verified,65,1.1,721,0,2026-12-24T17:02:00.004Z,https://p2pie.com/exchangers/xchange
+1582,EasySwap,suspended,verified,65,1,721,0,2026-12-28T01:02:00.002Z,https://p2pie.com/exchangers/easy-swap
+2031,MChanger,suspended,verified,65,1,721,0,2026-12-26T18:02:00.001Z,https://p2pie.com/exchangers/mchanger
 2183,OnexPay,suspended,unknown,13,0.8,721,0,2026-12-26T21:02:00.002Z,https://p2pie.com/exchangers/onexpay-io
-2311,RoyalCash,suspended,verified,65,0.8,721,0,2026-12-23T19:02:00.005Z,https://p2pie.com/exchangers/royalcash-cc
+2311,RoyalCash,suspended,verified,65,0.7,721,0,2026-12-23T19:02:00.005Z,https://p2pie.com/exchangers/royalcash-cc
 2338,Secret Exchange,suspended,unknown,7,0.6,721,0,2026-12-23T10:02:00.002Z,https://p2pie.com/exchangers/secretexchange
