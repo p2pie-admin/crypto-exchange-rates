@@ -4,43 +4,43 @@
 Данные собирает мониторинг [P2PIE](https://p2pie.com) из XML-выгрузок самих обменников. Архив здесь обновляется раз в сутки,
 файлы на [p2pie.com/data](https://p2pie.com/data) раз в час.
 
-**Курс USDT TRC20 → Сбербанк на 29 декабря 2026, 12:02 МСК:** лучший 1 USDT = 87.84 RUB, медиана 1 USDT = 83.77 RUB, предложений: 113.
+**Курс USDT TRC20 → Сбербанк на 30 декабря 2026, 10:02 МСК:** лучший 1 USDT = 86.50 RUB, медиана 1 USDT = 83.68 RUB, предложений: 114.
 
 ## Курсы популярных направлений
 
-Срез на 29 декабря 2026, 12:02 МСК.
+Срез на 30 декабря 2026, 10:02 МСК.
 
 | Направление | Лучший курс | Медиана | Предложений |
 |---|---|---|---|
-| [USDT TRC20 → T-bank RUB](https://p2pie.com/tether-usdt-trc20-to-t-bank-rub) | 1 USDT = 87.83 RUB | 1 USDT = 83.69 RUB | 113 |
-| [Ethereum (ETH) → USDT TRC20](https://p2pie.com/ethereum-eth-to-tether-usdt-trc20) | 1 ETH = 1 564 USDT | 1 ETH = 1 546 USDT | 113 |
-| [USDT TRC20 → Sber RUB](https://p2pie.com/tether-usdt-trc20-to-sber-rub) | 1 USDT = 87.84 RUB | 1 USDT = 83.77 RUB | 113 |
-| [USDT TRC20 → Bitcoin (BTC)](https://p2pie.com/tether-usdt-trc20-to-bitcoin-btc) | 1 BTC = 48 485 USDT | 1 BTC = 49 436 USDT | 110 |
-| [USDT TRC20 → Ethereum (ETH)](https://p2pie.com/tether-usdt-trc20-to-ethereum-eth) | 1 ETH = 1 555 USDT | 1 ETH = 1 577 USDT | 110 |
-| [Litecoin (LTC) → USDT TRC20](https://p2pie.com/litecoin-ltc-to-tether-usdt-trc20) | 1 LTC = 39.98 USDT | 1 LTC = 39.28 USDT | 108 |
-| [Bitcoin (BTC) → USDT TRC20](https://p2pie.com/bitcoin-btc-to-tether-usdt-trc20) | 1 BTC = 48 904 USDT | 1 BTC = 48 099 USDT | 108 |
-| [USDT TRC20 → Tron (TRX)](https://p2pie.com/tether-usdt-trc20-to-tron-trx) | 1 USDT = 3.5189 TRX | 1 USDT = 3.4411 TRX | 105 |
-| [Tron (TRX) → USDT TRC20](https://p2pie.com/tron-trx-to-tether-usdt-trc20) | 1 USDT = 3.4835 TRX | 1 USDT = 3.5316 TRX | 106 |
-| [USDT TRC20 → Alpha-bank RUB](https://p2pie.com/tether-usdt-trc20-to-alpha-bank-rub) | 1 USDT = 87.81 RUB | 1 USDT = 83.55 RUB | 105 |
-| [Ethereum (ETH) → USDT ERC20](https://p2pie.com/ethereum-eth-to-tether-usdt-erc20) | 1 ETH = 1 564 USDT | 1 ETH = 1 544 USDT | 103 |
-| [Bitcoin (BTC) → T-bank RUB](https://p2pie.com/bitcoin-btc-to-t-bank-rub) | 1 BTC = 4 241 888 RUB | 1 BTC = 4 041 283 RUB | 106 |
-| [Litecoin (LTC) → Ethereum (ETH)](https://p2pie.com/litecoin-ltc-to-ethereum-eth) | 1 ETH = 39.12 LTC | 1 ETH = 39.82 LTC | 103 |
-| [Ethereum (ETH) → Tron (TRX)](https://p2pie.com/ethereum-eth-to-tron-trx) | 1 ETH = 5 465 TRX | 1 ETH = 5 372 TRX | 102 |
-| [Bitcoin (BTC) → Sber RUB](https://p2pie.com/bitcoin-btc-to-sber-rub) | 1 BTC = 4 235 510 RUB | 1 BTC = 4 042 842 RUB | 105 |
-| [USDT TRC20 → Litecoin (LTC)](https://p2pie.com/tether-usdt-trc20-to-litecoin-ltc) | 1 LTC = 39.74 USDT | 1 LTC = 40.43 USDT | 103 |
-| [USDT ERC20 → Tron (TRX)](https://p2pie.com/tether-usdt-erc20-to-tron-trx) | 1 USDT = 3.5081 TRX | 1 USDT = 3.4369 TRX | 102 |
-| [Bitcoin (BTC) → Ethereum (ETH)](https://p2pie.com/bitcoin-btc-to-ethereum-eth) | 1 BTC = 31.32 ETH | 1 BTC = 30.72 ETH | 101 |
-| [Tron (TRX) → Ethereum (ETH)](https://p2pie.com/tron-trx-to-ethereum-eth) | 1 ETH = 5 447 TRX | 1 ETH = 5 533 TRX | 101 |
-| [Ethereum (ETH) → Litecoin (LTC)](https://p2pie.com/ethereum-eth-to-litecoin-ltc) | 1 ETH = 39.40 LTC | 1 ETH = 38.56 LTC | 100 |
-| [USDT TRC20 → Solana (SOL)](https://p2pie.com/tether-usdt-trc20-to-solana-sol) | 1 SOL = 59.81 USDT | 1 SOL = 60.64 USDT | 101 |
-| [Tron (TRX) → USDT ERC20](https://p2pie.com/tron-trx-to-tether-usdt-erc20) | 1 USDT = 3.4835 TRX | 1 USDT = 3.5467 TRX | 98 |
-| [USDT ERC20 → Ethereum (ETH)](https://p2pie.com/tether-usdt-erc20-to-ethereum-eth) | 1 ETH = 1 556 USDT | 1 ETH = 1 578 USDT | 101 |
-| [USDT TRC20 → USDT ERC20](https://p2pie.com/tether-usdt-trc20-to-tether-usdt-erc20) | 1 USDT = 1 USDT | 1 USDT = 1.0076 USDT | 99 |
-| [Litecoin (LTC) → Tron (TRX)](https://p2pie.com/litecoin-ltc-to-tron-trx) | 1 LTC = 139.55 TRX | 1 LTC = 137.17 TRX | 100 |
+| [USDT TRC20 → Bitcoin (BTC)](https://p2pie.com/tether-usdt-trc20-to-bitcoin-btc) | 1 BTC = 48 342 USDT | 1 BTC = 49 310 USDT | 113 |
+| [Ethereum (ETH) → USDT TRC20](https://p2pie.com/ethereum-eth-to-tether-usdt-trc20) | 1 ETH = 1 572 USDT | 1 ETH = 1 554 USDT | 110 |
+| [USDT TRC20 → Sber RUB](https://p2pie.com/tether-usdt-trc20-to-sber-rub) | 1 USDT = 86.50 RUB | 1 USDT = 83.68 RUB | 114 |
+| [USDT TRC20 → T-bank RUB](https://p2pie.com/tether-usdt-trc20-to-t-bank-rub) | 1 USDT = 86.93 RUB | 1 USDT = 83.70 RUB | 113 |
+| [Bitcoin (BTC) → USDT TRC20](https://p2pie.com/bitcoin-btc-to-tether-usdt-trc20) | 1 BTC = 48 831 USDT | 1 BTC = 48 007 USDT | 114 |
+| [USDT TRC20 → Ethereum (ETH)](https://p2pie.com/tether-usdt-trc20-to-ethereum-eth) | 1 ETH = 1 562 USDT | 1 ETH = 1 588 USDT | 108 |
+| [Litecoin (LTC) → USDT TRC20](https://p2pie.com/litecoin-ltc-to-tether-usdt-trc20) | 1 LTC = 39.71 USDT | 1 LTC = 39.09 USDT | 106 |
+| [Tron (TRX) → USDT TRC20](https://p2pie.com/tron-trx-to-tether-usdt-trc20) | 1 USDT = 3.486 TRX | 1 USDT = 3.5338 TRX | 107 |
+| [USDT TRC20 → Tron (TRX)](https://p2pie.com/tether-usdt-trc20-to-tron-trx) | 1 USDT = 3.5213 TRX | 1 USDT = 3.4318 TRX | 108 |
+| [Bitcoin (BTC) → T-bank RUB](https://p2pie.com/bitcoin-btc-to-t-bank-rub) | 1 BTC = 4 207 193 RUB | 1 BTC = 4 028 996 RUB | 106 |
+| [Bitcoin (BTC) → Sber RUB](https://p2pie.com/bitcoin-btc-to-sber-rub) | 1 BTC = 4 207 186 RUB | 1 BTC = 4 036 765 RUB | 105 |
+| [Ethereum (ETH) → USDT ERC20](https://p2pie.com/ethereum-eth-to-tether-usdt-erc20) | 1 ETH = 1 572 USDT | 1 ETH = 1 552 USDT | 103 |
+| [USDT TRC20 → Alpha-bank RUB](https://p2pie.com/tether-usdt-trc20-to-alpha-bank-rub) | 1 USDT = 86.52 RUB | 1 USDT = 83.67 RUB | 106 |
+| [USDT TRC20 → Litecoin (LTC)](https://p2pie.com/tether-usdt-trc20-to-litecoin-ltc) | 1 LTC = 39.49 USDT | 1 LTC = 40.21 USDT | 101 |
+| [Ethereum (ETH) → Tron (TRX)](https://p2pie.com/ethereum-eth-to-tron-trx) | 1 ETH = 5 501 TRX | 1 ETH = 5 410 TRX | 100 |
+| [USDT ERC20 → Ethereum (ETH)](https://p2pie.com/tether-usdt-erc20-to-ethereum-eth) | 1 ETH = 1 565 USDT | 1 ETH = 1 587 USDT | 100 |
+| [Bitcoin (BTC) → Ethereum (ETH)](https://p2pie.com/bitcoin-btc-to-ethereum-eth) | 1 BTC = 31.07 ETH | 1 BTC = 30.50 ETH | 100 |
+| [Litecoin (LTC) → Ethereum (ETH)](https://p2pie.com/litecoin-ltc-to-ethereum-eth) | 1 ETH = 39.55 LTC | 1 ETH = 40.20 LTC | 99 |
+| [USDT ERC20 → Tron (TRX)](https://p2pie.com/tether-usdt-erc20-to-tron-trx) | 1 USDT = 3.5105 TRX | 1 USDT = 3.4323 TRX | 102 |
+| [Ethereum (ETH) → Litecoin (LTC)](https://p2pie.com/ethereum-eth-to-litecoin-ltc) | 1 ETH = 39.81 LTC | 1 ETH = 39.00 LTC | 97 |
+| [USDT TRC20 → USDT ERC20](https://p2pie.com/tether-usdt-trc20-to-tether-usdt-erc20) | 1 USDT = 1 USDT | 1 USDT = 1.0075 USDT | 102 |
+| [USDT TRC20 → Solana (SOL)](https://p2pie.com/tether-usdt-trc20-to-solana-sol) | 1 SOL = 59.83 USDT | 1 SOL = 60.71 USDT | 97 |
+| [Litecoin (LTC) → Tron (TRX)](https://p2pie.com/litecoin-ltc-to-tron-trx) | 1 LTC = 138.77 TRX | 1 LTC = 136.65 TRX | 97 |
+| [Bitcoin (BTC) → Alpha-bank RUB](https://p2pie.com/bitcoin-btc-to-alpha-bank-rub) | 1 BTC = 4 200 673 RUB | 1 BTC = 4 035 293 RUB | 100 |
+| [Tron (TRX) → USDT ERC20](https://p2pie.com/tron-trx-to-tether-usdt-erc20) | 1 USDT = 3.486 TRX | 1 USDT = 3.5506 TRX | 99 |
 
 ## Доступность обменников
 
-За последние 30 дней 110 из 336 обменников отвечали на 99 % ежечасных проверок и больше. Полный список: [latest/exchangers.csv](latest/exchangers.csv).
+За последние 30 дней 112 из 336 обменников отвечали на 99 % ежечасных проверок и больше. Полный список: [latest/exchangers.csv](latest/exchangers.csv).
 
 ## Файлы
 
